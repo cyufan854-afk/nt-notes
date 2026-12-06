@@ -30,8 +30,9 @@
 - ID：trig_01FQQzFUS6pNsfTVEP33GbBb（名称：nt.tex 自动审阅（每 5 小时）；cron `47 */5 * * *`，UTC 0/5/10/15/20 点 47 分触发，发回本会话）
 
 ## 状态
-- 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 12.1 开始（L13692）
+- 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
+- 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
+- 下一步：第 5 遍（对抗式复核证明）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -388,12 +389,12 @@
 - [x] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
 - [x] 11.3 Irreducibility Criteria (L13436–13609)
 - [x] 11.4 Hensel's Lemma (L13610–13689)
-- [ ] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
-- [ ] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
-- [ ] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
-- [ ] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
-- [ ] 12.5 The Partition Function (L13997–14234)
-- [ ] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
+- [x] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
+- [x] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
+- [x] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
+- [x] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
+- [x] 12.5 The Partition Function (L13997–14234)
+- [x] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
 
 ## 第 5 遍：对抗式复核（逐个证明找缺口：跳步、隐含假设、边界情形；重点是长证明）
 - [ ] Notation Notation and Conventions (L73–144)
