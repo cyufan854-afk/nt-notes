@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 11.1 开始（L13366）
+- 下一步：第 4b 遍从 12.1 开始（L13692）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -384,10 +384,10 @@
 - [x] 10.9 The Gauss Circle Problem (L13244–13276)
 - [x] 10.10 Regular Lattice Polygons (L13277–13316)
 - [x] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
-- [ ] 11.1 Integer and Rational Roots (L13366–13402)
-- [ ] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
-- [ ] 11.3 Irreducibility Criteria (L13436–13609)
-- [ ] 11.4 Hensel's Lemma (L13610–13689)
+- [x] 11.1 Integer and Rational Roots (L13366–13402)
+- [x] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
+- [x] 11.3 Irreducibility Criteria (L13436–13609)
+- [x] 11.4 Hensel's Lemma (L13610–13689)
 - [ ] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
 - [ ] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
 - [ ] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
