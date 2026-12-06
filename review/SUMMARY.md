@@ -80,4 +80,4 @@ git apply nt-review.diff
 patch -p1 < nt-review.diff
 ```
 
-每处修改都是独立的 diff 块，编号和理由见上表（也见 findings.md）。不想要哪一条，就在 diff 里删掉对应的块再应用。
+每处修改对应 diff 里的一个块（F9 对应相邻的两个块），编号和理由见上表（也见 findings.md）。不想要哪一条，就在 diff 里删掉对应的块再应用。
