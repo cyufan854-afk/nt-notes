@@ -309,7 +309,19 @@
  	by a unit factor. Divisibility $\gamma\mid\alpha$ means $\alpha=\gamma\delta$ for some
  	$\delta\in E$. A nonzero nonunit $\pi\in E$ is irreducible if, for all $\alpha,\beta\in E$,
  	the equality $\pi=\alpha\beta$ forces $\alpha$ or $\beta$ to be a unit. It is prime if, for all
-@@ -12244,10 +12240,9 @@
+@@ -11733,10 +11729,7 @@
+ 	factorizations $n=ab$ with $1\le a\le b$. If $n$ is prime, its only
+ 	such factorization is $a=1,b=n$, giving the unique good
+ 	$t=\frac{n+1}{2}$; hence $t^*=\frac{n+1}{2}$. If $n$ is composite,
+-	write $n=ab$ with $1<a\le\sqrt{n}\le b<n$. The function $f(x)=x+\frac{n}{x}$ satisfies
+-	$f(x)-f(y)=(x-y)\big(1-\frac{n}{xy}\big)$, which has
+-	the sign of $-(x-y)$ whenever $0<xy<n$; taking $x=a\le\sqrt{n}$ and
+-	$y=1$ gives $0<xy=a\le\sqrt{n}<n$ (as $n>1$), so $f(a)<f(1)=1+n$, that is, $a+b<n+1$. Hence the good
++	write $n=ab$ with $1<a\le\sqrt{n}\le b<n$. Since $a,b>1$, we have $(a-1)(b-1)>0$, that is, $a+b<ab+1=n+1$. Hence the good
+ 	value $t=\frac{a+b}{2}$ corresponding to $(a,b)$
+ 	satisfies $t<\frac{n+1}{2}$. Therefore $t^*\le t<\frac{n+1}{2}$, so
+ 	$t^*\neq\frac{n+1}{2}$. By the bijection, $t^*$ corresponds to a
+@@ -12244,10 +12237,9 @@
  			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
  			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
  			each such rational, so $\delta\coloneqq\min_{p/q\in S}\big|\alpha-\tfrac{p}{q}\big|>0$.

@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 9.1 开始（L11223）
+- 下一步：第 4b 遍从 9.6 开始（L11783）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -366,11 +366,11 @@
 - [x] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
 - [x] 8.7 The Quadratic Rings \texorpdfstring{$\mathbb{Z}[\sqrt{d}]$}{Z[sqrt d]}, Residue Units, and Lifting the Exponent}\label{subsec:8.7 (L10527–10907)
 - [x] 8.8 Eisenstein Integers and Residue Counts (L10908–11220)
-- [ ] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)
-- [ ] 9.2 The Quadratic Character of Factors of Mersenne Numbers (L11504–11569)
-- [ ] 9.3 The Lucas--Lehmer Test (L11570–11633)
-- [ ] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
-- [ ] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
+- [x] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)
+- [x] 9.2 The Quadratic Character of Factors of Mersenne Numbers (L11504–11569)
+- [x] 9.3 The Lucas--Lehmer Test (L11570–11633)
+- [x] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
+- [x] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
 - [ ] 9.6 Elementary Estimates (L11783–12155)
 - [ ] 9.7 Sieve Methods (L12156–12225)
 - [ ] 10.1 Rational Approximation (L12228–12393)

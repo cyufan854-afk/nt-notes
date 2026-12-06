@@ -34,6 +34,7 @@
 | F27 | 10513 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.8 证明中“Proper equivalence preserves the represented integers by …”一句没说用来干什么；改为“由此得 (a)”，点明这一步完成了 (a) |
 | F28 | 10554 | 8.7 | 表述（可选） | 已改 | Definition 8.7.1 “A unit has an inverse in A_d”读起来像性质而非定义；改成与 Definition 8.2.1 一致的定义句式“A unit is an element with an inverse in A_d” |
 | F29 | 10922 | 8.8 | 表述（可选） | 已改 | Definition 8.8.1 同 F28：“A unit has an inverse in E”改为定义句式“A unit is an element with an inverse in E” |
+| F30 | 11736 | 9.5 | 表述（可选） | 已改 | Theorem 9.5.1 证明为得到 a+b<n+1 引入函数 f(x)=x+n/x 并讨论差的符号；直接用 (a−1)(b−1)>0 一行即得，更简洁 |
 
 ## 详细说明
 
