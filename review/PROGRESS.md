@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 10.1 开始（L12228）
+- 下一步：第 4b 遍从 11.1 开始（L13366）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -373,17 +373,17 @@
 - [x] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
 - [x] 9.6 Elementary Estimates (L11783–12155)
 - [x] 9.7 Sieve Methods (L12156–12225)
-- [ ] 10.1 Rational Approximation (L12228–12393)
-- [ ] 10.2 Beatty Sequences (L12394–12511)
-- [ ] 10.3 Continued Fractions (L12512–12849)
-- [ ] 10.4 Farey Fractions (L12850–12888)
-- [ ] 10.5 Hurwitz's Theorem (L12889–12939)
-- [ ] 10.6 Kronecker's Theorem (One Dimension) (L12940–12986)
-- [ ] 10.7 Pell's Equation (L12987–13106)
-- [ ] 10.8 Pick's Theorem}\label{subsec:10.8 (L13107–13243)
-- [ ] 10.9 The Gauss Circle Problem (L13244–13276)
-- [ ] 10.10 Regular Lattice Polygons (L13277–13316)
-- [ ] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
+- [x] 10.1 Rational Approximation (L12228–12393)
+- [x] 10.2 Beatty Sequences (L12394–12511)
+- [x] 10.3 Continued Fractions (L12512–12849)
+- [x] 10.4 Farey Fractions (L12850–12888)
+- [x] 10.5 Hurwitz's Theorem (L12889–12939)
+- [x] 10.6 Kronecker's Theorem (One Dimension) (L12940–12986)
+- [x] 10.7 Pell's Equation (L12987–13106)
+- [x] 10.8 Pick's Theorem}\label{subsec:10.8 (L13107–13243)
+- [x] 10.9 The Gauss Circle Problem (L13244–13276)
+- [x] 10.10 Regular Lattice Polygons (L13277–13316)
+- [x] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
 - [ ] 11.1 Integer and Rational Roots (L13366–13402)
 - [ ] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
 - [ ] 11.3 Irreducibility Criteria (L13436–13609)
