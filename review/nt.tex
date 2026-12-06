@@ -91,9 +91,9 @@ We use the following facts without separate proof.
 		finite counting, including the interpretation of $\binom{n}{k}$ as the number of $k$-element
 		subsets of an $n$-element set; the binomial theorem and inclusion--exclusion.
 		For a finite set $S$, both $|S|$ and $\#S$ denote its cardinality.
-		We use the pigeonhole principle in its finite and infinite forms. If infinitely
-		many objects are distributed among finitely many classes, some class contains
-		infinitely many of them. We also use the equivalence of injectivity and
+		We use the pigeonhole principle in its finite and infinite forms; the infinite form
+		says that if infinitely many objects are distributed among finitely many classes,
+		some class contains infinitely many of them. We also use the equivalence of injectivity and
 		surjectivity for maps between finite sets of equal size.
 	\item \emph{Algebra.} Elementary complex arithmetic, the real and imaginary parts $\operatorname{Re}z$ and
 	$\operatorname{Im}z$, conjugation, absolute values, and the triangle inequality; Euler's formula $e^{i\theta}=\cos\theta+i\sin\theta$ for real $\theta$ (so
@@ -106,8 +106,8 @@ We use the following facts without separate proof.
 		We also assume basic finite-dimensional linear algebra, including bases,
 		matrices, trace, determinant, eigenvalues, and eigenvectors. For a complex matrix $A$,
 		we write $A^*=\overline{A}^{\mathsf{T}}$ for its conjugate transpose. A square complex matrix $A$ is unitary if $A^*A=I$.
-		We use the Leibniz formula, multiplicativity,
-		and the behavior of determinants under transpose, conjugation, and elementary row operations.
+		We use the Leibniz formula for determinants, their multiplicativity,
+		and their behavior under transpose, conjugation, and elementary row operations.
 	\item \emph{Analysis.} Limits, continuity, differentiation, integration of functions of one real
 	variable, the mean value theorem, and the AM--GM inequality.
 		We use rearrangement of absolutely convergent series and interchange of sums in absolutely convergent double series.
@@ -1118,10 +1118,11 @@ $\tfrac{a}{d}(x-x_0)=\tfrac{b}{d}(y_0-y)$ with
 
 	The group of units $\ZmodUnits{n}$ consists of the classes admitting
 	a multiplicative inverse; equivalently, by Theorem~\ref{thm:3.2.1},
-	it consists of the classes of integers coprime to $n$. The residue class of $1$
-	is a unit. Inverses of units are units. If $u$ and $v$ are units, then
-	$uv$ is a unit with inverse $v^{-1}u^{-1}$, since $(uv)(v^{-1}u^{-1})=1$.
-	Associativity is inherited from $\mathbb{Z}_n$.
+	it consists of the classes of integers coprime to $n$. These classes form a group
+	under multiplication: the residue class of $1$
+	is a unit, inverses of units are units, and if $u$ and $v$ are units, then
+	$uv$ is a unit with inverse $v^{-1}u^{-1}$, since $(uv)(v^{-1}u^{-1})=1$;
+	associativity is inherited from $\mathbb{Z}_n$.
 
 	For a prime $p$, write $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$ and
 	$\mathbb{F}_p^\times=\ZmodUnits{p}$.
@@ -2288,10 +2289,10 @@ Suppose first that $n$ is prime. For $n=2$, the result is $1\equiv-1\pmod{2}$.
 		(10n+1)\mid A\iff (10n+1)\mid(x-ny),\qquad
 		(10n-1)\mid A\iff (10n-1)\mid(x+ny).
 	\]
-	The case $n=1$ gives the tests for $11$ and $9$, and $n=2$ gives the
-	tests for $21$ and $19$. For $7$, the test is $7\mid A$ if and only if
+	The case $n=1$ gives the tests for $11$ and $9$, the case $n=2$ gives the
+	tests for $21$ and $19$, and the case $n=3$ gives the test $29\mid A$ if and only if $29\mid(x+3y)$.
+	Since $7\mid21$, the case $n=2$ also gives the test for $7$: $7\mid A$ if and only if
 	$7\mid(x-2y)$.
-	For $n=3$, we obtain $29\mid A$ if and only if $29\mid(x+3y)$.
 \end{theorem}
 
 \begin{proof} Put $m=10n+1$. Then
@@ -2518,9 +2519,7 @@ the positive integers not exceeding $x$.
 	\]
 	Interchanging $m$ and $n$ in the same calculation evaluates the second sum.
 	The result is unchanged because $mn$, $m+n$, and $d=\gcd(m,n)$ are unchanged,
-	and $x_0=x\bmod d$. When $m=1$, we have $d=1$, and the formula becomes
-	$\sum_{i=0}^{n-1}\lfloor x/n+i/n\rfloor=x$; this is
-	Theorem~\ref{thm:4.3.3} with the argument $x/n$ and $n$ summands.
+	and $x_0=x\bmod d$.
 \end{proof}
 \subsection{Base-\texorpdfstring{$m$}{m} Expansions of Fractions: Digits, Remainders, and Periodicity}
 
@@ -2529,7 +2528,7 @@ the positive integers not exceeding $x$.
 		d_k=\left\lfloor\frac{m r_{k-1}}{n}\right\rfloor,\qquad r_k=m r_{k-1}-d_kn.
 	\]
 	The base-$m$ expansion of $a/n$ is $0.d_1d_2d_3\ldots$, with digits
-	interpreted in base $m$. Throughout this subsection, we use the digit sequence
+	interpreted in base $m$. We always use the digit sequence
 	chosen by this recurrence. Once a remainder is $0$, every subsequent digit
 	and remainder is $0$, so a terminating expansion is continued with zeros.
 	For $m>10$, each $d_k$ occupies one digit position, as in Definition~\ref{def:4.1.1}.

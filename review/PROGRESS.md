@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 3 遍（表述优化）
-- 下一步：第 3 遍从 Notation 开始（L73）
+- 下一步：第 3 遍从 5.1 开始（L3360）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -132,30 +132,30 @@
 - [x] 2d 全局一致性：拼写（aspell）无误；标签名与实际编号全部一致；无重复词、无冠词误用；编译 0 错误 0 警告
 
 ## 第 3 遍：表述优化（按放宽后的标准逐小节重读）
-- [ ] Notation Notation and Conventions (L73–144)
-- [ ] 1.1 Basic Divisibility Properties (L147–200)
-- [ ] 1.2 The Division Algorithm (L201–265)
-- [ ] 2.1 Primes and Their Infinitude (L268–339)
-- [ ] 2.2 Greatest Common Divisors, Least Common Multiples, and the Euclidean Algorithm (L340–614)
-- [ ] 2.3 The Fundamental Theorem of Arithmetic (L615–753)
-- [ ] 2.4 Fermat Numbers (L754–797)
-- [ ] 2.5 Fibonacci Numbers and Greatest Common Divisors (L798–885)
-- [ ] 2.6 Linear Diophantine Equations and Nonnegative Integer Representations (L886–962)
-- [ ] 3.1 Congruences and Basic Properties (L965–1026)
-- [ ] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
-- [ ] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
-- [ ] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
-- [ ] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
-- [ ] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
-- [ ] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
-- [ ] 4.2 Digit Sums and Divisibility (L2170–2377)
-- [ ] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
-- [ ] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
-- [ ] 4.5 The $p$-adic Valuation (L2671–2826)
-- [ ] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
-- [ ] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
-- [ ] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
-- [ ] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
+- [x] Notation Notation and Conventions (L73–144)
+- [x] 1.1 Basic Divisibility Properties (L147–200)
+- [x] 1.2 The Division Algorithm (L201–265)
+- [x] 2.1 Primes and Their Infinitude (L268–339)
+- [x] 2.2 Greatest Common Divisors, Least Common Multiples, and the Euclidean Algorithm (L340–614)
+- [x] 2.3 The Fundamental Theorem of Arithmetic (L615–753)
+- [x] 2.4 Fermat Numbers (L754–797)
+- [x] 2.5 Fibonacci Numbers and Greatest Common Divisors (L798–885)
+- [x] 2.6 Linear Diophantine Equations and Nonnegative Integer Representations (L886–962)
+- [x] 3.1 Congruences and Basic Properties (L965–1026)
+- [x] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
+- [x] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
+- [x] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
+- [x] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
+- [x] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
+- [x] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
+- [x] 4.2 Digit Sums and Divisibility (L2170–2377)
+- [x] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
+- [x] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
+- [x] 4.5 The $p$-adic Valuation (L2671–2826)
+- [x] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
+- [x] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
+- [x] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
+- [x] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
 - [ ] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
 - [ ] 5.2 Perfect and Amicable Numbers (L3570–3695)
 - [ ] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
