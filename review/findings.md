@@ -32,6 +32,8 @@
 | F25 | 10282 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.3 唯一性证明中“The matrix is (1 n; 0 1)”未引入 n，也没说为什么右下角是 1；补“由行列式为 1……for some n∈ℤ” |
 | F26 | 10342 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.4 证明“nonzero x,y satisfying 0<\|x\|<√p, 0<\|y\|<√p”中 nonzero 与 0<\|x\|,0<\|y\| 重复，删去 |
 | F27 | 10513 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.8 证明中“Proper equivalence preserves the represented integers by …”一句没说用来干什么；改为“由此得 (a)”，点明这一步完成了 (a) |
+| F28 | 10554 | 8.7 | 表述（可选） | 已改 | Definition 8.7.1 “A unit has an inverse in A_d”读起来像性质而非定义；改成与 Definition 8.2.1 一致的定义句式“A unit is an element with an inverse in A_d” |
+| F29 | 10922 | 8.8 | 表述（可选） | 已改 | Definition 8.8.1 同 F28：“A unit has an inverse in E”改为定义句式“A unit is an element with an inverse in E” |
 
 ## 详细说明
 

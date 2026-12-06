@@ -291,6 +291,24 @@
  	To distinguish the two forms, note that $5 \equiv 1 \pmod{4}$ gives $x^{2} + 5y^{2}
  		\equiv x^{2} + y^{2} \pmod{4}$, so an odd value of $x^{2} + 5y^{2}$ is
  	congruent to $1$ modulo $4$. Since part (a) limits $p$ to
+@@ -10551,7 +10547,7 @@
+ 	$\delta\in A_d$. In particular, an integer $n\neq0$ divides
+ 	$a+b\sqrt d$ exactly when it divides both $a$ and $b$.
+ 
+-	A unit has an inverse in $A_d$. Two elements are associates if one
++	A unit is an element with an inverse in $A_d$. Two elements are associates if one
+ 	is a unit times the other. A nonzero nonunit $\pi$ is irreducible if
+ 	$\pi=\alpha\beta$ with $\alpha,\beta\in A_d$ forces $\alpha$ or
+ 	$\beta$ to be a unit. These definitions agree with
+@@ -10919,7 +10915,7 @@
+ 		\bar\alpha=a+b\omega^2=(a-b)-b\omega,
+ 		\qquad N(\alpha)=\alpha\bar\alpha=a^2-ab+b^2.
+ 	\]
+-	A unit has an inverse in $E$. Two elements are associates if they differ
++	A unit is an element with an inverse in $E$. Two elements are associates if they differ
+ 	by a unit factor. Divisibility $\gamma\mid\alpha$ means $\alpha=\gamma\delta$ for some
+ 	$\delta\in E$. A nonzero nonunit $\pi\in E$ is irreducible if, for all $\alpha,\beta\in E$,
+ 	the equality $\pi=\alpha\beta$ forces $\alpha$ or $\beta$ to be a unit. It is prime if, for all
 @@ -12244,10 +12240,9 @@
  			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
  			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
