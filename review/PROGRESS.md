@@ -30,7 +30,7 @@
 
 ## 状态
 - 当前阶段：第 1 遍（逐行通读）
-- 下一步：从 5.1 开始（L3360）
+- 下一步：从 6.1 开始（L4728）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -58,13 +58,13 @@
 - [x] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
 - [x] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
 - [x] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
-- [ ] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
-- [ ] 5.2 Perfect and Amicable Numbers (L3570–3695)
-- [ ] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
-- [ ] 5.4 Incidence Algebras and M{\"o}bius Inversion (L4045–4190)
-- [ ] 5.5 The von Mangoldt Function (L4191–4221)
-- [ ] 5.6 Ramanujan Sums (L4222–4307)
-- [ ] 5.7 Average Orders of Arithmetic Functions (L4308–4725)
+- [x] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
+- [x] 5.2 Perfect and Amicable Numbers (L3570–3695)
+- [x] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
+- [x] 5.4 Incidence Algebras and M{\"o}bius Inversion (L4045–4190)
+- [x] 5.5 The von Mangoldt Function (L4191–4221)
+- [x] 5.6 Ramanujan Sums (L4222–4307)
+- [x] 5.7 Average Orders of Arithmetic Functions (L4308–4725)
 - [ ] 6.1 The Order of an Element; Period Lengths of Base-$m$ Expansions}\label{subsec:6.1 (L4728–4943)
 - [ ] 6.2 Primitive Roots (L4944–5352)
 - [ ] 6.3 The Index (Discrete Logarithm)}\label{subsec:6.3 (L5353–5421)
