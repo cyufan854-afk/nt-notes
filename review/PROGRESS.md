@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 8.1 开始（L9393）
+- 下一步：第 4b 遍从 8.2 开始（L9832）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -358,7 +358,7 @@
 - [x] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
 - [x] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
 - [x] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
-- [ ] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
+- [x] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
 - [ ] 8.2 Gaussian Integers (L9832–9958)
 - [ ] 8.3 Jacobi's Two-Square Formula (L9959–10036)
 - [ ] 8.4 Pythagorean Triples (L10037–10062)
