@@ -74,3 +74,45 @@
  	chosen by this recurrence. Once a remainder is $0$, every subsequent digit
  	and remainder is $0$, so a terminating expansion is continued with zeros.
  	For $m>10$, each $d_k$ occupies one digit position, as in Definition~\ref{def:4.1.1}.
+@@ -6534,8 +6533,8 @@
+ 	\[
+ 		\Phi_n(x,y)\coloneqq\sum_{j=0}^{\varphi(n)}c_j x^j y^{\varphi(n)-j}\in\mathbb{Z}[x,y].
+ 	\]
+-	For integers $a,b$, its value $\Phi_n(a,b)$ is an integer. Any factor with exponent $0$
+-	has value $1$, including when its base is $0$.
++	For integers $a,b$, its value $\Phi_n(a,b)$ is an integer; here, as throughout, a power with
++	exponent $0$ has value $1$ even when its base is $0$.
+ 	Then $a^{n} - b^{n} = \prod_{d \mid n} \Phi_d(a, b)$. When $b\neq0$,
+ 	the definition agrees with $b^{\varphi(n)}\Phi_n(a/b)$.
+ \end{theorem}
+@@ -8496,7 +8495,7 @@
+ 					\[
+ 						N_i=p_i^{e_i-1}(p_i-1),\qquad d_i=\gcd(k,N_i).
+ 					\]
+-					For $\alpha=2$, put
++					Put
+ 					$\delta_{\mathrm{sgn}}=\gcd(k,2)$. For $\alpha\ge3$, write
+ 					uniquely
+ 					\[
+@@ -8506,7 +8505,6 @@
+ 					\]
+ 					and put
+ 					\[
+-						\delta_{\mathrm{sgn}}=\gcd(k,2),\qquad
+ 						\delta_{\mathrm{cyc}}=\gcd(k,2^{\alpha-2}).
+ 					\]
+ 					Define
+@@ -12244,10 +12242,9 @@
+ 			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
+ 			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
+ 			each such rational, so $\delta\coloneqq\min_{p/q\in S}\big|\alpha-\tfrac{p}{q}\big|>0$.
+-			Choose $N$ with $\tfrac{1}{N}<\delta$; the construction above produces $p/q$ with $q\le N$ and
+-			$\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{qN}\le\tfrac{1}{q^2}$; writing this fraction in lowest
+-			terms as $p'/q'$, we get $q'\le q$ and
+-	$\big|\alpha-\tfrac{p'}{q'}\big|=\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{q^{2}}\le\tfrac{1}{q'^{2}}$. Thus $p'/q'\in S$, yet
++			Choose $N$ with $\tfrac{1}{N}<\delta$. The construction above produces $p/q$ with $q\le N$ and
++			$\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{qN}\le\tfrac{1}{N}$, and its reduction $p'/q'$ to lowest
++			terms lies in $S$, as just shown. Thus $p'/q'\in S$, yet
+ 	$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{N}<\delta$, contradicting
+ 	the minimality of $\delta$. Therefore $S$ is infinite. For each fixed
+ 	$q$, only finitely many integers $p$ can satisfy
