@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 8.2 开始（L9832）
+- 下一步：第 4b 遍从 8.7 开始（L10527）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -359,11 +359,11 @@
 - [x] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
 - [x] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
 - [x] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
-- [ ] 8.2 Gaussian Integers (L9832–9958)
-- [ ] 8.3 Jacobi's Two-Square Formula (L9959–10036)
-- [ ] 8.4 Pythagorean Triples (L10037–10062)
-- [ ] 8.5 Fermat's Method of Infinite Descent (L10063–10094)
-- [ ] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
+- [x] 8.2 Gaussian Integers (L9832–9958)
+- [x] 8.3 Jacobi's Two-Square Formula (L9959–10036)
+- [x] 8.4 Pythagorean Triples (L10037–10062)
+- [x] 8.5 Fermat's Method of Infinite Descent (L10063–10094)
+- [x] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
 - [ ] 8.7 The Quadratic Rings \texorpdfstring{$\mathbb{Z}[\sqrt{d}]$}{Z[sqrt d]}, Residue Units, and Lifting the Exponent}\label{subsec:8.7 (L10527–10907)
 - [ ] 8.8 Eisenstein Integers and Residue Counts (L10908–11220)
 - [ ] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)

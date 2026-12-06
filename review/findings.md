@@ -27,6 +27,11 @@
 | F20 | 2157 | 4.1 | 表述（可选） | 已改 | Theorem 4.1.3 证明中构造出第二种展开后直接以 "First," 开始唯一性论证，读者不清楚接下来要证什么；加一句"只剩证明恰有这两种展开"作提示 |
 | F21 | 3948 | 5.3 | 表述（可选） | 已改 | Theorem 5.3.4 证明中 "each class of words identified by rotation has exactly d elements" 读起来像是说每个旋转类都有 d 个元素；实际只针对最小周期为 d 的词所在的类，改为 "the rotation class of such a word" |
 | F22 | 9527 | 8.1 | 表述（可选） | 已改 | Theorem 8.1.5 充分性部分直接写 n=k²m 且 m 的素因子只有 2 和 ≡1 (mod 4) 的素数，没点明这正是用了假设（≡3 (mod 4) 的素数指数为偶数）；补上这半句 |
+| F23 | 10073 | 8.5 | 表述（可选） | 已改 | Theorem 8.5.1 证明连说两遍“(x²,y²,z) 是本原勾股数组”（“…is a primitive Pythagorean triple. In the primitive triple (x²,y²,z), …”），合成一句 |
+| F24 | 10172 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.1(a) 证明里逆矩阵在几行内写了两遍，末尾“so primitivity is preserved in both directions”又重复了“bijectively onto itself”；删去重复 |
+| F25 | 10282 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.3 唯一性证明中“The matrix is (1 n; 0 1)”未引入 n，也没说为什么右下角是 1；补“由行列式为 1……for some n∈ℤ” |
+| F26 | 10342 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.4 证明“nonzero x,y satisfying 0<\|x\|<√p, 0<\|y\|<√p”中 nonzero 与 0<\|x\|,0<\|y\| 重复，删去 |
+| F27 | 10513 | 8.6 | 表述（可选） | 已改 | Theorem 8.6.8 证明中“Proper equivalence preserves the represented integers by …”一句没说用来干什么；改为“由此得 (a)”，点明这一步完成了 (a) |
 
 ## 详细说明
 
