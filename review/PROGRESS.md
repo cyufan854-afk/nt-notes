@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 6.7 开始（L5804）
+- 下一步：第 5 遍从 7.1 开始（L6906）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -434,11 +434,11 @@
 - [x] 6.4 The Carmichael Function (L5422–5542)
 - [x] 6.5 Carmichael Numbers (L5543–5600)
 - [x] 6.6 The Group-Theoretic Viewpoint}\label{subsec:6.6 (L5601–5803)
-- [ ] 6.7 Group-Theoretic Results and a Generalization of Wilson's Theorem (L5804–5943)
-- [ ] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
-- [ ] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
-- [ ] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
-- [ ] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
+- [x] 6.7 Group-Theoretic Results and a Generalization of Wilson's Theorem (L5804–5943)
+- [x] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
+- [x] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
+- [x] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
+- [x] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
 - [ ] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
 - [ ] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
 - [ ] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
