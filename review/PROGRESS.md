@@ -30,7 +30,7 @@
 
 ## 状态
 - 当前阶段：第 1 遍（逐行通读）
-- 下一步：从 7.1 开始（L6906）
+- 下一步：从 8.1 开始（L9393）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -76,17 +76,17 @@
 - [x] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
 - [x] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
 - [x] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
-- [ ] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
-- [ ] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
-- [ ] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
-- [ ] 7.4 Wilson Pairing and Square Roots of $-1$ (L7432–7573)
-- [ ] 7.5 The Law of Quadratic Reciprocity and Its Applications (L7574–7888)
-- [ ] 7.6 Jacobi and Kronecker Symbols; Taking Square Roots (L7889–8233)
-- [ ] 7.7 Higher Power Residues, Roots of Unity, and the Power-Residue Symbol (L8234–8458)
-- [ ] 7.8 Power Congruences Modulo Prime Powers and Composite Numbers (L8459–8734)
-- [ ] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
-- [ ] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
-- [ ] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
+- [x] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
+- [x] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
+- [x] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
+- [x] 7.4 Wilson Pairing and Square Roots of $-1$ (L7432–7573)
+- [x] 7.5 The Law of Quadratic Reciprocity and Its Applications (L7574–7888)
+- [x] 7.6 Jacobi and Kronecker Symbols; Taking Square Roots (L7889–8233)
+- [x] 7.7 Higher Power Residues, Roots of Unity, and the Power-Residue Symbol (L8234–8458)
+- [x] 7.8 Power Congruences Modulo Prime Powers and Composite Numbers (L8459–8734)
+- [x] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
+- [x] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
+- [x] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
 - [ ] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
 - [ ] 8.2 Gaussian Integers (L9832–9958)
 - [ ] 8.3 Jacobi's Two-Square Formula (L9959–10036)
