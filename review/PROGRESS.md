@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 4.1 开始（L2038）
+- 下一步：第 5 遍从 5.1 开始（L3360）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -412,15 +412,15 @@
 - [x] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
 - [x] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
 - [x] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
-- [ ] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
-- [ ] 4.2 Digit Sums and Divisibility (L2170–2377)
-- [ ] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
-- [ ] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
-- [ ] 4.5 The $p$-adic Valuation (L2671–2826)
-- [ ] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
-- [ ] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
-- [ ] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
-- [ ] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
+- [x] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
+- [x] 4.2 Digit Sums and Divisibility (L2170–2377)
+- [x] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
+- [x] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
+- [x] 4.5 The $p$-adic Valuation (L2671–2826)
+- [x] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
+- [x] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
+- [x] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
+- [x] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
 - [ ] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
 - [ ] 5.2 Perfect and Amicable Numbers (L3570–3695)
 - [ ] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
