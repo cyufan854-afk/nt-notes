@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 3.1 开始（L965）
+- 下一步：第 5 遍从 4.1 开始（L2038）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -406,12 +406,12 @@
 - [x] 2.4 Fermat Numbers (L754–797)
 - [x] 2.5 Fibonacci Numbers and Greatest Common Divisors (L798–885)
 - [x] 2.6 Linear Diophantine Equations and Nonnegative Integer Representations (L886–962)
-- [ ] 3.1 Congruences and Basic Properties (L965–1026)
-- [ ] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
-- [ ] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
-- [ ] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
-- [ ] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
-- [ ] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
+- [x] 3.1 Congruences and Basic Properties (L965–1026)
+- [x] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
+- [x] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
+- [x] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
+- [x] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
+- [x] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
 - [ ] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
 - [ ] 4.2 Digit Sums and Divisibility (L2170–2377)
 - [ ] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
