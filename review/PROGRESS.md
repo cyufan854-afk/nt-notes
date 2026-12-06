@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 7.7 开始（L8234）
+- 下一步：第 5 遍从 7.8 开始（L8459）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -445,7 +445,7 @@
 - [x] 7.4 Wilson Pairing and Square Roots of $-1$ (L7432–7573)
 - [x] 7.5 The Law of Quadratic Reciprocity and Its Applications (L7574–7888)
 - [x] 7.6 Jacobi and Kronecker Symbols; Taking Square Roots (L7889–8233)
-- [ ] 7.7 Higher Power Residues, Roots of Unity, and the Power-Residue Symbol (L8234–8458)
+- [x] 7.7 Higher Power Residues, Roots of Unity, and the Power-Residue Symbol (L8234–8458)
 - [ ] 7.8 Power Congruences Modulo Prime Powers and Composite Numbers (L8459–8734)
 - [ ] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
 - [ ] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
