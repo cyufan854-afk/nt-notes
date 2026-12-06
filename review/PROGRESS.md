@@ -22,7 +22,7 @@
 - 每完成一块（约 300–600 行或一个小节）就：更新 findings.md，重新生成 diff；若 nt.tex 有改动，用 pdflatex 编译两遍，确认 0 错误、0 未定义引用（缺 TeX 时先 `apt-get update`，再装 texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern）；更新本文件的进度；commit（带会话规定的署名行）并 push 到 origin claude/adoring-carson-y5b40c。这样一轮随时被额度打断也不会丢进度。
 
 ## 停止条件
-- 第 5 遍全部完成：收尾，然后停用定时任务。
+- 第 4b 遍和第 5 遍全部完成：收尾，然后停用定时任务。
 - 或日期到 2027-01-16（UTC）及之后：用当前结果收尾（SUMMARY 里注明完成到哪里），然后停用定时任务。
 - 收尾：写 SUMMARY.md（中文：总体结论，包括 Qwen "几乎无懈可击"的说法是否成立；diff 中每处修改的说明，错误与可选优化分开列；需作者判断的条目），用 `git apply --check` 确认 diff 能应用到 nt.base.tex，commit 并 push，用 SendUserFile（status: proactive）把 nt-review.diff 和 SUMMARY.md 发给用户，本文件标记"已完成"。
 
@@ -30,8 +30,8 @@
 - ID：trig_01FQQzFUS6pNsfTVEP33GbBb（名称：nt.tex 自动审阅（每 5 小时）；cron `47 */5 * * *`，UTC 0/5/10/15/20 点 47 分触发，发回本会话）
 
 ## 状态
-- 当前阶段：第 5 遍（对抗式复核）
-- 下一步：第 5 遍从 Notation/§1 开始；重点放在长证明（如 6.2.6、6.11.9、7.10.3、8.1.11、8.6.3、9.6.5、10.2.2、10.8.2、12.5.3）
+- 当前阶段：第 4b 遍（§3–§12 逐句重读）
+- 下一步：第 4b 遍从 3.1 开始（L965）；之后第 5 遍（长证明已复核：4.1.3、4.2.7、6.11.8、10.8.2 的对角线论证，均无问题）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -312,6 +312,88 @@
 - [x] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
 - [x] 12.5 The Partition Function (L13997–14234)
 - [x] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
+
+## 第 4b 遍：§3–§12 逐句重读原文（第 4 遍这部分多凭第 1 遍印象；这次逐段 sed/Read 原文，逐句找可选优化）
+- [ ] 3.1 Congruences and Basic Properties (L965–1026)
+- [ ] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
+- [ ] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
+- [ ] 3.4 The Chinese Remainder Theorem, Euler's Totient Function, and Exponent Reduction (L1361–1520)
+- [ ] 3.5 Binomial Congruences and Wolstenholme's Theorem (L1521–1943)
+- [ ] 3.6 Polynomial Congruences and Lagrange's Theorem (L1944–2035)
+- [ ] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
+- [ ] 4.2 Digit Sums and Divisibility (L2170–2377)
+- [ ] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
+- [ ] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
+- [ ] 4.5 The $p$-adic Valuation (L2671–2826)
+- [ ] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
+- [ ] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
+- [ ] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
+- [ ] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
+- [ ] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
+- [ ] 5.2 Perfect and Amicable Numbers (L3570–3695)
+- [ ] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
+- [ ] 5.4 Incidence Algebras and M{\"o}bius Inversion (L4045–4190)
+- [ ] 5.5 The von Mangoldt Function (L4191–4221)
+- [ ] 5.6 Ramanujan Sums (L4222–4307)
+- [ ] 5.7 Average Orders of Arithmetic Functions (L4308–4725)
+- [ ] 6.1 The Order of an Element; Period Lengths of Base-$m$ Expansions}\label{subsec:6.1 (L4728–4943)
+- [ ] 6.2 Primitive Roots (L4944–5352)
+- [ ] 6.3 The Index (Discrete Logarithm)}\label{subsec:6.3 (L5353–5421)
+- [ ] 6.4 The Carmichael Function (L5422–5542)
+- [ ] 6.5 Carmichael Numbers (L5543–5600)
+- [ ] 6.6 The Group-Theoretic Viewpoint}\label{subsec:6.6 (L5601–5803)
+- [ ] 6.7 Group-Theoretic Results and a Generalization of Wilson's Theorem (L5804–5943)
+- [ ] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
+- [ ] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
+- [ ] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
+- [ ] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
+- [ ] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
+- [ ] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
+- [ ] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
+- [ ] 7.4 Wilson Pairing and Square Roots of $-1$ (L7432–7573)
+- [ ] 7.5 The Law of Quadratic Reciprocity and Its Applications (L7574–7888)
+- [ ] 7.6 Jacobi and Kronecker Symbols; Taking Square Roots (L7889–8233)
+- [ ] 7.7 Higher Power Residues, Roots of Unity, and the Power-Residue Symbol (L8234–8458)
+- [ ] 7.8 Power Congruences Modulo Prime Powers and Composite Numbers (L8459–8734)
+- [ ] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
+- [ ] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
+- [ ] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
+- [ ] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
+- [ ] 8.2 Gaussian Integers (L9832–9958)
+- [ ] 8.3 Jacobi's Two-Square Formula (L9959–10036)
+- [ ] 8.4 Pythagorean Triples (L10037–10062)
+- [ ] 8.5 Fermat's Method of Infinite Descent (L10063–10094)
+- [ ] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
+- [ ] 8.7 The Quadratic Rings \texorpdfstring{$\mathbb{Z}[\sqrt{d}]$}{Z[sqrt d]}, Residue Units, and Lifting the Exponent}\label{subsec:8.7 (L10527–10907)
+- [ ] 8.8 Eisenstein Integers and Residue Counts (L10908–11220)
+- [ ] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)
+- [ ] 9.2 The Quadratic Character of Factors of Mersenne Numbers (L11504–11569)
+- [ ] 9.3 The Lucas--Lehmer Test (L11570–11633)
+- [ ] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
+- [ ] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
+- [ ] 9.6 Elementary Estimates (L11783–12155)
+- [ ] 9.7 Sieve Methods (L12156–12225)
+- [ ] 10.1 Rational Approximation (L12228–12393)
+- [ ] 10.2 Beatty Sequences (L12394–12511)
+- [ ] 10.3 Continued Fractions (L12512–12849)
+- [ ] 10.4 Farey Fractions (L12850–12888)
+- [ ] 10.5 Hurwitz's Theorem (L12889–12939)
+- [ ] 10.6 Kronecker's Theorem (One Dimension) (L12940–12986)
+- [ ] 10.7 Pell's Equation (L12987–13106)
+- [ ] 10.8 Pick's Theorem}\label{subsec:10.8 (L13107–13243)
+- [ ] 10.9 The Gauss Circle Problem (L13244–13276)
+- [ ] 10.10 Regular Lattice Polygons (L13277–13316)
+- [ ] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
+- [ ] 11.1 Integer and Rational Roots (L13366–13402)
+- [ ] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
+- [ ] 11.3 Irreducibility Criteria (L13436–13609)
+- [ ] 11.4 Hensel's Lemma (L13610–13689)
+- [ ] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
+- [ ] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
+- [ ] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
+- [ ] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
+- [ ] 12.5 The Partition Function (L13997–14234)
+- [ ] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
 
 ## 第 5 遍：对抗式复核（逐个证明找缺口：跳步、隐含假设、边界情形；重点是长证明）
 - [ ] Notation Notation and Conventions (L73–144)
