@@ -10,4 +10,4 @@
 
 （基线 nt.base.tex 已包含 2026-12-06 交付的两处修改，不在本 diff 中：第 908 行 Frobenius 定理加 "integers"；第 13783 行 Cauchy–Davenport 证明中单点集情形改写为 "say $A=\{a\}$, then $A+B=\{a+b\mid b\in B\}$ is a translate of $B$, so $|A+B|=|B|=|A|+|B|-1$"。）
 
-第 1 遍截至 L12393（§1–§9 全部，§10.1）：未发现问题。
+第 1 遍截至 L13363（§1–§10 全部）：未发现问题。
