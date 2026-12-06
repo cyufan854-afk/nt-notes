@@ -30,7 +30,7 @@
 
 ## 状态
 - 当前阶段：第 1 遍（逐行通读）
-- 下一步：从 4.4 开始（L2525）
+- 下一步：从 5.1 开始（L3360）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -52,12 +52,12 @@
 - [x] 4.1 Base Representations and Lucas's Theorem (L2038–2169)
 - [x] 4.2 Digit Sums and Divisibility (L2170–2377)
 - [x] 4.3 The Floor Function and Distance to the Nearest Integer (L2378–2524)
-- [ ] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
-- [ ] 4.5 The $p$-adic Valuation (L2671–2826)
-- [ ] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
-- [ ] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
-- [ ] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
-- [ ] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
+- [x] 4.4 Base-$m$ Expansions of Fractions: Digits, Remainders, and Periodicity (L2525–2670)
+- [x] 4.5 The $p$-adic Valuation (L2671–2826)
+- [x] 4.6 Prime-Power Formulas for gcd and lcm: A Valuation-Theoretic Review (L2827–2934)
+- [x] 4.7 Legendre's Formula and Kummer's Theorem (L2935–3095)
+- [x] 4.8 The Lifting-the-Exponent Lemma (L3096–3278)
+- [x] 4.9 Applications of Valuations to Elementary Exponential Diophantine Equations (L3279–3357)
 - [ ] 5.1 Divisor Functions and Basic Divisor-Sum Identities (L3360–3569)
 - [ ] 5.2 Perfect and Amicable Numbers (L3570–3695)
 - [ ] 5.3 Dirichlet Convolution and M{\"o}bius Inversion (L3696–4044)
