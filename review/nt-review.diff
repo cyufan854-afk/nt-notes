@@ -82,7 +82,30 @@
  
  	For a prime $p$, write $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$ and
  	$\mathbb{F}_p^\times=\ZmodUnits{p}$.
-@@ -2288,10 +2289,10 @@
+@@ -2154,6 +2155,7 @@
+ 	Keeping the earlier digits, replacing $d_\ell$ by $d_\ell-1$, and replacing
+ 	all later zeros by $b-1$ gives a second expansion, since
+ 	$\sum_{i>\ell}(b-1)b^{-i}=b^{-\ell}$.
++	It remains to show that these are the only two expansions.
+ 	First, there is only one terminating digit sequence: for any two such sequences,
+ 	choose a positive integer $K$ such that all their digits after position $K$ are zero. Their first
+ 	$K$ digits represent the same integer $b^Kx$ in base $b$.
+@@ -2174,10 +2176,10 @@
+ 		\sum_{i=0}^{k} d_i$, where $n = (d_k d_{k-1} \cdots d_0)_b$ is the
+ 	base-$b$ representation of $n$. Leading zeros contribute nothing, so the value does not depend on
+ 	how many of them are written,
+-	and $S_b(0) = 0$. In particular, when the base is a prime $p$, compute $S_p(n)$ from the
+-	unique base-$p$ representation $n=\sum_{i\ge0}d_ip^i$ of
+-	Theorem~\ref{thm:4.1.1}, where $0\le d_i\le p-1$ and all but finitely many
+-	$d_i$ vanish.
++	and $S_b(0) = 0$. When the base is a prime $p$, we often write the
++	unique base-$p$ representation of Theorem~\ref{thm:4.1.1} as $n=\sum_{i\ge0}d_ip^i$,
++	where $0\le d_i\le p-1$ and all but finitely many
++	$d_i$ vanish; then $S_p(n)=\sum_{i\ge0}d_i$.
+ \end{definition}
+ \begin{theorem}\label{thm:4.2.1} For any polynomial $P$ with integer
+ 	coefficients and any $a, b \in \mathbb{Z}$, we have $(a - b) \mid (P(a) - P(b))$.
+@@ -2288,10 +2290,10 @@
  		(10n+1)\mid A\iff (10n+1)\mid(x-ny),\qquad
  		(10n-1)\mid A\iff (10n-1)\mid(x+ny).
  	\]
@@ -96,7 +119,7 @@
  \end{theorem}
  
  \begin{proof} Put $m=10n+1$. Then
-@@ -2518,9 +2519,7 @@
+@@ -2518,9 +2520,7 @@
  	\]
  	Interchanging $m$ and $n$ in the same calculation evaluates the second sum.
  	The result is unchanged because $mn$, $m+n$, and $d=\gcd(m,n)$ are unchanged,
@@ -107,7 +130,7 @@
  \end{proof}
  \subsection{Base-\texorpdfstring{$m$}{m} Expansions of Fractions: Digits, Remainders, and Periodicity}
  
-@@ -2529,7 +2528,7 @@
+@@ -2529,7 +2529,7 @@
  		d_k=\left\lfloor\frac{m r_{k-1}}{n}\right\rfloor,\qquad r_k=m r_{k-1}-d_kn.
  	\]
  	The base-$m$ expansion of $a/n$ is $0.d_1d_2d_3\ldots$, with digits
@@ -116,7 +139,7 @@
  	chosen by this recurrence. Once a remainder is $0$, every subsequent digit
  	and remainder is $0$, so a terminating expansion is continued with zeros.
  	For $m>10$, each $d_k$ occupies one digit position, as in Definition~\ref{def:4.1.1}.
-@@ -3058,8 +3057,9 @@
+@@ -3058,8 +3058,9 @@
  		Dividing by $p-1$ and using the valuation formula above proves
  		the carry interpretation.
  
@@ -128,7 +151,7 @@
  	Write $Q=A/B$ in lowest terms with $A,B\in\mathbb{Z}^+$.
  	If $B>1$, a prime divisor $q$ of $B$ would satisfy $q\nmid A$ and
  	$v_q(Q)=-v_q(B)<0$, a contradiction. Hence $B=1$, so $Q$ is an integer.
-@@ -3403,7 +3403,8 @@
+@@ -3403,7 +3404,8 @@
  					theorem of arithmetic (Theorem~\ref{thm:2.3.3}), each prime divisor
  					$p$ of $d$ divides exactly one of $m$ and $n$. Its entire contribution
  					$p^{v_p(d)}$ goes into $d_1$ if $p\mid m$ and into $d_2$ if $p\mid n$.
@@ -138,7 +161,18 @@
  					$\tau(mn)=\tau(m)\tau(n)$ and $\sigma(mn)=\big(\sum_{d_1\mid
  							m}d_1\big)\big(\sum_{d_2\mid n}d_2\big)=\sigma(m)\sigma(n)$.
  					Since $\tau(1)=\sigma(1)=1$, both functions are multiplicative.
-@@ -6060,7 +6061,6 @@
+@@ -3945,8 +3947,8 @@
+ 		=\sum_{d\mid n}\mu(d)m^{n/d}.
+ 	\]
+ 	If a word has least cyclic period $d$, its distinct rotations are the
+-	$d$ shifts by $0,1,\ldots,d-1$. Thus each class of words identified by
+-	rotation has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
++	$d$ shifts by $0,1,\ldots,d-1$. Thus the rotation class of such a word
++	has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
+ 	For each $d\mid n$, the $A_m(d)$ words of length $n$ with least cyclic
+ 	period $d$ form $A_m(d)/d$ such classes. Hence
+ 	\[
+@@ -6060,7 +6062,6 @@
  	$v_p(x)\ge0$. For $x,y\in\mathbb{Z}_{(p)}$, we have $x\equiv y\pmod{p}$ exactly when
  	$v_p(x-y)\ge1$.
  	Here we retain $v_p(0)=+\infty$, so these criteria include zero.
@@ -146,7 +180,7 @@
  		A rational number that is a $p$-integer for every prime $p$ lies in $\mathbb{Z}$:
  		writing such a number as $a/b$ in lowest terms with $b \ge 1$, we see that if a prime $p$ divided
  		$b$ then $v_p(b) \ge 1$ while $v_p(a) = 0$ (as $\gcd(a, b) = 1$), so $v_p(a/b) = -v_p(b) < 0$,
-@@ -6534,8 +6534,8 @@
+@@ -6534,8 +6535,8 @@
  	\[
  		\Phi_n(x,y)\coloneqq\sum_{j=0}^{\varphi(n)}c_j x^j y^{\varphi(n)-j}\in\mathbb{Z}[x,y].
  	\]
@@ -157,7 +191,7 @@
  	Then $a^{n} - b^{n} = \prod_{d \mid n} \Phi_d(a, b)$. When $b\neq0$,
  	the definition agrees with $b^{\varphi(n)}\Phi_n(a/b)$.
  \end{theorem}
-@@ -7102,9 +7102,7 @@
+@@ -7102,9 +7103,7 @@
  		\equiv x^{2} \pmod{p}$ and $b \equiv y^{2}$, then $ab \equiv (xy)^{2}$.
  
  	Next, let $a \in Q$. Multiplication by $a$ is a bijection of
@@ -168,7 +202,7 @@
  	$aQ \subseteq Q$, and $|aQ| = |Q|$, so $aQ = Q$. Since multiplication
  		by $a$ permutes $\ZmodUnits{p} = Q \sqcup N$ and fixes the
  		subset $Q$ setwise, it must map $N$ onto $N$: for $b \in N$ we get $ab
-@@ -8496,7 +8494,7 @@
+@@ -8496,7 +8495,7 @@
  					\[
  						N_i=p_i^{e_i-1}(p_i-1),\qquad d_i=\gcd(k,N_i).
  					\]
@@ -177,7 +211,7 @@
  					$\delta_{\mathrm{sgn}}=\gcd(k,2)$. For $\alpha\ge3$, write
  					uniquely
  					\[
-@@ -8506,7 +8504,6 @@
+@@ -8506,7 +8505,6 @@
  					\]
  					and put
  					\[
@@ -185,7 +219,7 @@
  						\delta_{\mathrm{cyc}}=\gcd(k,2^{\alpha-2}).
  					\]
  					Define
-@@ -12244,10 +12241,9 @@
+@@ -12244,10 +12242,9 @@
  			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
  			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
  			each such rational, so $\delta\coloneqq\min_{p/q\in S}\big|\alpha-\tfrac{p}{q}\big|>0$.

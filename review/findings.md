@@ -23,6 +23,9 @@
 | F16 | 3406 | 5.1 | 表述（可选） | 已改 | Theorem 5.1.2(b) 证明只说明了每个因子 d 唯一对应一对 (d₁,d₂)，没说明每一对都给出 mn 的一个因子，而 τ、σ 的乘性要用双射；补上这一句（Theorem 5.1.3 的证明里就明确写了"is a bijection"） |
 | F17 | 6062 | 6.8 | 表述（可选） | 已改 | von Staudt–Clausen 定理证明开头 "Thus this terminology uses the same ring and congruence as before." 与第一句（已说明 p-integer 就是 Definition 3.5.1 的环）重复，且 "Thus" 无所承接；删去 |
 | F18 | 7105 | 7.2 | 表述（可选） | 已改 | Theorem 7.2.3 另证中"a⁻¹ 也属于 Q"的说明对论证没有用处（乘以 a 是单位群上的双射与 a⁻¹ 是否为剩余无关），删去以免读者以为它是必要步骤 |
+| F19 | 2177 | 4.2 | 表述（可选） | 已改 | Definition 4.2.1 最后一句以 "In particular" 开头，但它并不是从前文推出的特例，而是说明素数底时常用的无穷和写法；改为直接陈述 |
+| F20 | 2157 | 4.1 | 表述（可选） | 已改 | Theorem 4.1.3 证明中构造出第二种展开后直接以 "First," 开始唯一性论证，读者不清楚接下来要证什么；加一句"只剩证明恰有这两种展开"作提示 |
+| F21 | 3948 | 5.3 | 表述（可选） | 已改 | Theorem 5.3.4 证明中 "each class of words identified by rotation has exactly d elements" 读起来像是说每个旋转类都有 d 个元素；实际只针对最小周期为 d 的词所在的类，改为 "the rotation class of such a word" |
 
 ## 详细说明
 

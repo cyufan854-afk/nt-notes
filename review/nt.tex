@@ -2155,6 +2155,7 @@ Suppose first that $n$ is prime. For $n=2$, the result is $1\equiv-1\pmod{2}$.
 	Keeping the earlier digits, replacing $d_\ell$ by $d_\ell-1$, and replacing
 	all later zeros by $b-1$ gives a second expansion, since
 	$\sum_{i>\ell}(b-1)b^{-i}=b^{-\ell}$.
+	It remains to show that these are the only two expansions.
 	First, there is only one terminating digit sequence: for any two such sequences,
 	choose a positive integer $K$ such that all their digits after position $K$ are zero. Their first
 	$K$ digits represent the same integer $b^Kx$ in base $b$.
@@ -2175,10 +2176,10 @@ Suppose first that $n$ is prime. For $n=2$, the result is $1\equiv-1\pmod{2}$.
 		\sum_{i=0}^{k} d_i$, where $n = (d_k d_{k-1} \cdots d_0)_b$ is the
 	base-$b$ representation of $n$. Leading zeros contribute nothing, so the value does not depend on
 	how many of them are written,
-	and $S_b(0) = 0$. In particular, when the base is a prime $p$, compute $S_p(n)$ from the
-	unique base-$p$ representation $n=\sum_{i\ge0}d_ip^i$ of
-	Theorem~\ref{thm:4.1.1}, where $0\le d_i\le p-1$ and all but finitely many
-	$d_i$ vanish.
+	and $S_b(0) = 0$. When the base is a prime $p$, we often write the
+	unique base-$p$ representation of Theorem~\ref{thm:4.1.1} as $n=\sum_{i\ge0}d_ip^i$,
+	where $0\le d_i\le p-1$ and all but finitely many
+	$d_i$ vanish; then $S_p(n)=\sum_{i\ge0}d_i$.
 \end{definition}
 \begin{theorem}\label{thm:4.2.1} For any polynomial $P$ with integer
 	coefficients and any $a, b \in \mathbb{Z}$, we have $(a - b) \mid (P(a) - P(b))$.
@@ -3946,8 +3947,8 @@ $p$ and $2^{p}-1$ both prime. As $3\nmid
 		=\sum_{d\mid n}\mu(d)m^{n/d}.
 	\]
 	If a word has least cyclic period $d$, its distinct rotations are the
-	$d$ shifts by $0,1,\ldots,d-1$. Thus each class of words identified by
-	rotation has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
+	$d$ shifts by $0,1,\ldots,d-1$. Thus the rotation class of such a word
+	has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
 	For each $d\mid n$, the $A_m(d)$ words of length $n$ with least cyclic
 	period $d$ form $A_m(d)/d$ such classes. Hence
 	\[
