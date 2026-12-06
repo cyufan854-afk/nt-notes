@@ -236,9 +236,9 @@ prerequisite tools can be introduced first.
 	division form; if $0 < r < b$, then $a = (-q-1)b + (b - r)$ is in
 	division form. Therefore, for all $a, b \in \mathbb{Z}$ with $b > 0$,
 	the integer $a$ can be written in division form. For uniqueness, suppose $a = qb
-		+ r = q'b + r'$ with $0 \le r, r' < b$; then $b \mid (r-r')$. If $r-r'=0$, then $r=r'$
-		immediately. Otherwise, Theorem~\ref{thm:1.1.1} gives $b\le |r-r'|$, contradicting $|r-r'|<b$,
-		which holds because $0\le r,r'<b$ gives $-b<r-r'<b$. Hence $r=r'$ in all cases; then
+		+ r = q'b + r'$ with $0 \le r, r' < b$; then $b \mid (r-r')$, and $-b<r-r'<b$ because
+		$0\le r,r'<b$. If $r\neq r'$, Theorem~\ref{thm:1.1.1} would give $b\le |r-r'|$, a
+		contradiction. Hence $r=r'$; then
 		$(q-q')b=r'-r=0$ with $b\neq0$, so $q=q'$.
 
 	Since $a=qb+r$ and $b>0$, the condition $0\le r<b$ is equivalent to
@@ -323,7 +323,7 @@ prerequisite tools can be introduced first.
 	we have $v=\lfloor q/d\rfloor\ge0$. Now $N=(du+1)q=d(uq+v)+r$,
 	so uniqueness of the remainder gives $r=d-1$. Thus $q=dv+d-1\ge d-1>1$.
 	Also $q<N$ because $p>1$, so the induction hypothesis applied to $q$
-	gives the required prime factor of $N$.
+	gives a prime factor of $q$ of the required form, and it divides $N$ because $q\mid N$.
 
 	Suppose $p_1,\ldots,p_k$ ($k\ge1$, as $3$ is such a prime) were all the primes
 	of the form $4m+3$, and set $N=4p_1\cdots p_k-1$. Then $N>1$ and $N$ is odd. Since
@@ -346,7 +346,7 @@ prerequisite tools can be introduced first.
 	divisible by both $a$ and $b$. By convention, $\gcd(0, 0)=0$ and $\lcm(0, n)=\lcm(n, 0)=0$
 	for every integer $n$; in particular, $\lcm(0, 0)=0$.
 	When $a,b$ are not both zero, the positive common divisors include $1$ and are bounded by the absolute
-	value of any nonzero input (Theorem~\ref{thm:1.1.1}). For nonzero $a,b$,
+	value of any nonzero input (Theorem~\ref{thm:1.1.1}), so a greatest one exists. For nonzero $a,b$,
 	the positive common multiples include $|ab|$, so the set has a least element by well-ordering.
 \end{definition}
 \begin{definition}[coprime]\label{def:2.2.2} Integers $a$ and $b$ are
@@ -427,8 +427,8 @@ prerequisite tools can be introduced first.
 \begin{proof}
 Replacing $a,b$ by $|a|,|b|$ changes neither their gcd nor the set of
 		integer linear combinations: negating an input is compensated by
-		negating its coefficient. If either $a$ or $b$ is zero, the assertion
-		follows directly. We may therefore assume $a,b>0$.
+		negating its coefficient. If one of $a,b$ is zero, say $b=0$, then $\gcd(a,b)=|a|$ and the
+		integers $ax+by$ are exactly the multiples of $a$, so the assertion holds. We may therefore assume $a,b>0$.
 
 		Run the Euclidean algorithm (Theorem~\ref{thm:2.2.2}) with $r_0=a$ and $r_1=b$.
 		For $i\ge1$ with $r_i>0$, let $q_i$ be the quotient on dividing $r_{i-1}$ by $r_i$
@@ -3057,8 +3057,9 @@ every $t\ge0$. Taking $L=i$ and $P=j-i$ proves the assertion.
 		Dividing by $p-1$ and using the valuation formula above proves
 		the carry interpretation.
 
-	The same calculation applied directly to the positive rational number
-	$Q=n!/(k!(n-k)!)$ shows that $v_p(Q)\ge0$ for every prime $p$.
+	As a by-product, the calculation gives another proof that binomial coefficients are integers
+	(compare Theorem~\ref{thm:3.5.1}). Applied directly to the positive rational number
+	$Q=n!/(k!(n-k)!)$, it shows that $v_p(Q)\ge0$ for every prime $p$.
 	Write $Q=A/B$ in lowest terms with $A,B\in\mathbb{Z}^+$.
 	If $B>1$, a prime divisor $q$ of $B$ would satisfy $q\nmid A$ and
 	$v_q(Q)=-v_q(B)<0$, a contradiction. Hence $B=1$, so $Q$ is an integer.
