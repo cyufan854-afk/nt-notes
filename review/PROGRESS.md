@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍（对抗式复核证明）
+- 下一步：第 5 遍从 3.1 开始（L965）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -397,15 +397,15 @@
 - [x] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
 
 ## 第 5 遍：对抗式复核（逐个证明找缺口：跳步、隐含假设、边界情形；重点是长证明）
-- [ ] Notation Notation and Conventions (L73–144)
-- [ ] 1.1 Basic Divisibility Properties (L147–200)
-- [ ] 1.2 The Division Algorithm (L201–265)
-- [ ] 2.1 Primes and Their Infinitude (L268–339)
-- [ ] 2.2 Greatest Common Divisors, Least Common Multiples, and the Euclidean Algorithm (L340–614)
-- [ ] 2.3 The Fundamental Theorem of Arithmetic (L615–753)
-- [ ] 2.4 Fermat Numbers (L754–797)
-- [ ] 2.5 Fibonacci Numbers and Greatest Common Divisors (L798–885)
-- [ ] 2.6 Linear Diophantine Equations and Nonnegative Integer Representations (L886–962)
+- [x] Notation Notation and Conventions (L73–144)
+- [x] 1.1 Basic Divisibility Properties (L147–200)
+- [x] 1.2 The Division Algorithm (L201–265)
+- [x] 2.1 Primes and Their Infinitude (L268–339)
+- [x] 2.2 Greatest Common Divisors, Least Common Multiples, and the Euclidean Algorithm (L340–614)
+- [x] 2.3 The Fundamental Theorem of Arithmetic (L615–753)
+- [x] 2.4 Fermat Numbers (L754–797)
+- [x] 2.5 Fibonacci Numbers and Greatest Common Divisors (L798–885)
+- [x] 2.6 Linear Diophantine Equations and Nonnegative Integer Representations (L886–962)
 - [ ] 3.1 Congruences and Basic Properties (L965–1026)
 - [ ] 3.2 Inverses, Linear Congruences, and Residue Systems (L1027–1243)
 - [ ] 3.3 The Fermat--Euler and Wilson Theorems (L1244–1360)
