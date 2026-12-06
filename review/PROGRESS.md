@@ -29,8 +29,8 @@
 - ID：trig_01FQQzFUS6pNsfTVEP33GbBb（名称：nt.tex 自动审阅（每 5 小时）；cron `47 */5 * * *`，UTC 0/5/10/15/20 点 47 分触发，发回本会话）
 
 ## 状态
-- 当前阶段：第 1 遍（逐行通读）
-- 下一步：从 11.1 开始（L13366）
+- 当前阶段：第 2 遍（复核与验证）
+- 下一步：第 1 遍完成；开始第 2 遍 2b（计算验证）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -113,19 +113,19 @@
 - [x] 10.9 The Gauss Circle Problem (L13244–13276)
 - [x] 10.10 Regular Lattice Polygons (L13277–13316)
 - [x] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
-- [ ] 11.1 Integer and Rational Roots (L13366–13402)
-- [ ] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
-- [ ] 11.3 Irreducibility Criteria (L13436–13609)
-- [ ] 11.4 Hensel's Lemma (L13610–13689)
-- [ ] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
-- [ ] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
-- [ ] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
-- [ ] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
-- [ ] 12.5 The Partition Function (L13997–14234)
-- [ ] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
+- [x] 11.1 Integer and Rational Roots (L13366–13402)
+- [x] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
+- [x] 11.3 Irreducibility Criteria (L13436–13609)
+- [x] 11.4 Hensel's Lemma (L13610–13689)
+- [x] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
+- [x] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
+- [x] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
+- [x] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
+- [x] 12.5 The Partition Function (L13997–14234)
+- [x] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
 
 ## 第 2 遍：复核与验证
-- [ ] 2a 逐条复核 findings.md：每条都尝试反驳，标记"确认"或"撤回"；撤回的要从 nt.tex 还原
+- [x] 2a 逐条复核 findings.md：每条都尝试反驳，标记"确认"或"撤回"；撤回的要从 nt.tex 还原（第 1 遍没有新发现，无需复核）
 - [ ] 2b 计算验证：用小程序核对各节的数值例子、表格、公式和定理陈述（§2–§12 逐节进行，在下方记录完成到哪一节）
 - [ ] 2c 引用核对：用脚本列出全部 `\ref` 引用，逐节核对被引结果确实存在且支撑该步骤
 - [ ] 2d 全局一致性：记号与约定、编号、编译日志中的警告
