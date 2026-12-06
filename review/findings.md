@@ -11,3 +11,8 @@
 （基线 nt.base.tex 已包含 2026-12-06 交付的两处修改，不在本 diff 中：第 908 行 Frobenius 定理加 "integers"；第 13783 行 Cauchy–Davenport 证明中单点集情形改写为 "say $A=\{a\}$, then $A+B=\{a+b\mid b\in B\}$ is a translate of $B$, so $|A+B|=|B|=|A|+|B|-1$"。）
 
 第 1 遍（逐行通读 §1–§12，全部 14264 行）已完成：未发现需要修改的问题。
+
+第 2 遍（复核与验证）已完成，未发现问题：
+- 引用：全部 166 处带分项的引用（如 Theorem X(c)）都指向存在的分项；主证明里没有引用后文结果；无未定义引用；标签名与实际编号一致。
+- 拼写与机械检查：aspell 只报出数学记号和专业术语；无重复词、无冠词误用；pdflatex 编译 0 错误、0 未定义引用、0 溢出行。
+- 计算验证（约 120 万个用例，全部通过），覆盖：Fermat/Fibonacci 数、Frobenius 硬币定理、指数约化（3.4.5）、Wolstenholme（3.5.6–3.5.8）、3.5.9 两个同余、3.5.11、Lucas 定理、数字和（4.2.4）、整除检验（4.2.5）、取整和（4.3.3–4.3.4）、b 进制小数周期（4.4、6.1.3–6.1.5）、Legendre/Kummer、各版 LTE、4.9 节指数方程；τ 上界、Thābit 规则、Lambert 级数、项链计数、Ramanujan 和与 Hölder 公式、γ 的误差界；阶的性质、原根存在性、6.2.4、Carmichael 函数、Korselt 判别法、Gauss 的 Wilson 推广、Bernoulli 数/Faulhaber/von Staudt–Clausen、Bauer 恒等式、6.9.2、Lerch 公式、6.11.8 的分圆值赋值、Zsigmondy 例外；二次互反与补充律、7.5.2 各条、最小非剩余界、Gauss 引理取整形式、Wilson 配对与 Morley 同余、Jacobi 算法及 t≤log₂n、Kronecker 符号乘性及例外、Tonelli–Shanks/Atkin/Cipolla 等开方算法、7.8.2 计数公式、Gauss 和的符号、Jacobi 和与 7.11.5 的点数公式；r₂ 公式与两平方和判别、a²−ab+b²、Gauss 二项式同余、若干类数与 −20 判别式的表示、x²+xy+2y² 的表示判别、ψ_d 公式；各素性检验（9.1.1、9.1.5、Proth、9.1.10、9.1.11、Lucas–Lehmer）、Mersenne 因子、π(x) 各界、∏p<4^x、Bonse、Bertrand 素数链；√d 连分数与 Pell 基本解；五边形数递推、p(n) 上界、Euler 分拆定理、Cauchy–Davenport、Erdős–Heilbronn、EGZ 及其最优性、三平方和。
