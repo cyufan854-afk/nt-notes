@@ -207,7 +207,7 @@
  						N_i=p_i^{e_i-1}(p_i-1),\qquad d_i=\gcd(k,N_i).
  					\]
 -					For $\alpha=2$, put
-+					Put
++					Also put
  					$\delta_{\mathrm{sgn}}=\gcd(k,2)$. For $\alpha\ge3$, write
  					uniquely
  					\[
@@ -344,7 +344,7 @@
 -	$\big|\alpha-\tfrac{p'}{q'}\big|=\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{q^{2}}\le\tfrac{1}{q'^{2}}$. Thus $p'/q'\in S$, yet
 +			Choose $N$ with $\tfrac{1}{N}<\delta$. The construction above produces $p/q$ with $q\le N$ and
 +			$\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{qN}\le\tfrac{1}{N}$, and its reduction $p'/q'$ to lowest
-+			terms lies in $S$, as just shown. Thus $p'/q'\in S$, yet
++			terms lies in $S$, as just shown, yet
  	$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{N}<\delta$, contradicting
  	the minimality of $\delta$. Therefore $S$ is infinite. For each fixed
  	$q$, only finitely many integers $p$ can satisfy
