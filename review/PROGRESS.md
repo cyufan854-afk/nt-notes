@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 6.1 开始（L4728）
+- 下一步：第 5 遍从 6.7 开始（L5804）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -428,12 +428,12 @@
 - [x] 5.5 The von Mangoldt Function (L4191–4221)
 - [x] 5.6 Ramanujan Sums (L4222–4307)
 - [x] 5.7 Average Orders of Arithmetic Functions (L4308–4725)
-- [ ] 6.1 The Order of an Element; Period Lengths of Base-$m$ Expansions}\label{subsec:6.1 (L4728–4943)
-- [ ] 6.2 Primitive Roots (L4944–5352)
-- [ ] 6.3 The Index (Discrete Logarithm)}\label{subsec:6.3 (L5353–5421)
-- [ ] 6.4 The Carmichael Function (L5422–5542)
-- [ ] 6.5 Carmichael Numbers (L5543–5600)
-- [ ] 6.6 The Group-Theoretic Viewpoint}\label{subsec:6.6 (L5601–5803)
+- [x] 6.1 The Order of an Element; Period Lengths of Base-$m$ Expansions}\label{subsec:6.1 (L4728–4943)
+- [x] 6.2 Primitive Roots (L4944–5352)
+- [x] 6.3 The Index (Discrete Logarithm)}\label{subsec:6.3 (L5353–5421)
+- [x] 6.4 The Carmichael Function (L5422–5542)
+- [x] 6.5 Carmichael Numbers (L5543–5600)
+- [x] 6.6 The Group-Theoretic Viewpoint}\label{subsec:6.6 (L5601–5803)
 - [ ] 6.7 Group-Theoretic Results and a Generalization of Wilson's Theorem (L5804–5943)
 - [ ] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
 - [ ] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
