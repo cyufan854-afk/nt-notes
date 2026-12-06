@@ -22,7 +22,7 @@
 - 每完成一块（约 300–600 行或一个小节）就：更新 findings.md，重新生成 diff；若 nt.tex 有改动，用 pdflatex 编译两遍，确认 0 错误、0 未定义引用（缺 TeX 时先 `apt-get update`，再装 texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern）；更新本文件的进度；commit（带会话规定的署名行）并 push 到 origin claude/adoring-carson-y5b40c。这样一轮随时被额度打断也不会丢进度。
 
 ## 停止条件
-- 第 4b 遍和第 5 遍全部完成：收尾，然后停用定时任务。
+- 第 4b 遍、第 5 遍、第 6 遍和终审全部完成：收尾，然后停用定时任务。
 - 或日期到 2027-01-16（UTC）及之后：用当前结果收尾（SUMMARY 里注明完成到哪里），然后停用定时任务。
 - 收尾：写 SUMMARY.md（中文：总体结论，包括 Qwen "几乎无懈可击"的说法是否成立；diff 中每处修改的说明，错误与可选优化分开列；需作者判断的条目），用 `git apply --check` 确认 diff 能应用到 nt.base.tex，commit 并 push，用 SendUserFile（status: proactive）把 nt-review.diff 和 SUMMARY.md 发给用户，本文件标记"已完成"。
 
@@ -30,9 +30,10 @@
 - ID：trig_01FQQzFUS6pNsfTVEP33GbBb（名称：nt.tex 自动审阅（每 5 小时）；cron `47 */5 * * *`，UTC 0/5/10/15/20 点 47 分触发，发回本会话）
 
 ## 状态
-- 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
+- 当前阶段：第 6 遍（第 4b 遍、第 5 遍均已于 2026-12-06 完成；第 5 遍未发现数学错误）
+- 第 5 遍说明：§1–§7 逐个证明重新复核；§8–§12 的证明当天已在第 4b 遍逐句核对过，第 5 遍对其做了定理陈述的边界情形核查，并新增程序验证 checks/batch5.py（8.1.7、8.4.1、8.6.3、9.1.7、9.4.2、9.5.1、10.3.6、10.4.1、10.5.1、10.9.1、11.1.2、12.4.1，全部通过）以及 7.6.3 中 t≤log₂n 的界（n<20001）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 8.1 开始（L9393）
+- 下一步：第 6 遍：Notation–§2 逐句重读（L73–962）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -450,42 +451,48 @@
 - [x] 7.9 Quadratic Algebras over \texorpdfstring{$\mathbb{F}_p$}{F\_p} and Cipolla's Algorithm (L8735–8917)
 - [x] 7.10 The Quadratic Gauss Sum and Reciprocity (L8918–9149)
 - [x] 7.11 Multiplicative Characters, Gauss Sums, and Jacobi Sums}\label{subsec:7.11 (L9150–9390)
-- [ ] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
-- [ ] 8.2 Gaussian Integers (L9832–9958)
-- [ ] 8.3 Jacobi's Two-Square Formula (L9959–10036)
-- [ ] 8.4 Pythagorean Triples (L10037–10062)
-- [ ] 8.5 Fermat's Method of Infinite Descent (L10063–10094)
-- [ ] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
-- [ ] 8.7 The Quadratic Rings \texorpdfstring{$\mathbb{Z}[\sqrt{d}]$}{Z[sqrt d]}, Residue Units, and Lifting the Exponent}\label{subsec:8.7 (L10527–10907)
-- [ ] 8.8 Eisenstein Integers and Residue Counts (L10908–11220)
-- [ ] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)
-- [ ] 9.2 The Quadratic Character of Factors of Mersenne Numbers (L11504–11569)
-- [ ] 9.3 The Lucas--Lehmer Test (L11570–11633)
-- [ ] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
-- [ ] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
-- [ ] 9.6 Elementary Estimates (L11783–12155)
-- [ ] 9.7 Sieve Methods (L12156–12225)
-- [ ] 10.1 Rational Approximation (L12228–12393)
-- [ ] 10.2 Beatty Sequences (L12394–12511)
-- [ ] 10.3 Continued Fractions (L12512–12849)
-- [ ] 10.4 Farey Fractions (L12850–12888)
-- [ ] 10.5 Hurwitz's Theorem (L12889–12939)
-- [ ] 10.6 Kronecker's Theorem (One Dimension) (L12940–12986)
-- [ ] 10.7 Pell's Equation (L12987–13106)
-- [ ] 10.8 Pick's Theorem}\label{subsec:10.8 (L13107–13243)
-- [ ] 10.9 The Gauss Circle Problem (L13244–13276)
-- [ ] 10.10 Regular Lattice Polygons (L13277–13316)
-- [ ] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
-- [ ] 11.1 Integer and Rational Roots (L13366–13402)
-- [ ] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
-- [ ] 11.3 Irreducibility Criteria (L13436–13609)
-- [ ] 11.4 Hensel's Lemma (L13610–13689)
-- [ ] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
-- [ ] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
-- [ ] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
-- [ ] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
-- [ ] 12.5 The Partition Function (L13997–14234)
-- [ ] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
+- [x] 8.1 Sums of Squares and Gauss's Binomial Congruence (L9393–9831)
+- [x] 8.2 Gaussian Integers (L9832–9958)
+- [x] 8.3 Jacobi's Two-Square Formula (L9959–10036)
+- [x] 8.4 Pythagorean Triples (L10037–10062)
+- [x] 8.5 Fermat's Method of Infinite Descent (L10063–10094)
+- [x] 8.6 Binary Quadratic Forms and the Class Number (L10095–10526)
+- [x] 8.7 The Quadratic Rings \texorpdfstring{$\mathbb{Z}[\sqrt{d}]$}{Z[sqrt d]}, Residue Units, and Lifting the Exponent}\label{subsec:8.7 (L10527–10907)
+- [x] 8.8 Eisenstein Integers and Residue Counts (L10908–11220)
+- [x] 9.1 Quadratic-Residue and Order-Based Primality Criteria (L11223–11503)
+- [x] 9.2 The Quadratic Character of Factors of Mersenne Numbers (L11504–11569)
+- [x] 9.3 The Lucas--Lehmer Test (L11570–11633)
+- [x] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
+- [x] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
+- [x] 9.6 Elementary Estimates (L11783–12155)
+- [x] 9.7 Sieve Methods (L12156–12225)
+- [x] 10.1 Rational Approximation (L12228–12393)
+- [x] 10.2 Beatty Sequences (L12394–12511)
+- [x] 10.3 Continued Fractions (L12512–12849)
+- [x] 10.4 Farey Fractions (L12850–12888)
+- [x] 10.5 Hurwitz's Theorem (L12889–12939)
+- [x] 10.6 Kronecker's Theorem (One Dimension) (L12940–12986)
+- [x] 10.7 Pell's Equation (L12987–13106)
+- [x] 10.8 Pick's Theorem}\label{subsec:10.8 (L13107–13243)
+- [x] 10.9 The Gauss Circle Problem (L13244–13276)
+- [x] 10.10 Regular Lattice Polygons (L13277–13316)
+- [x] 10.11 Minkowski's Convex-Body Theorem}\label{subsec:10.11 (L13317–13363)
+- [x] 11.1 Integer and Rational Roots (L13366–13402)
+- [x] 11.2 Gauss's Lemma on Primitive Polynomials (L13403–13435)
+- [x] 11.3 Irreducibility Criteria (L13436–13609)
+- [x] 11.4 Hensel's Lemma (L13610–13689)
+- [x] 12.1 Polynomial Tools for Additive Problems (L13692–13763)
+- [x] 12.2 Sumsets and the Cauchy--Davenport Theorem (L13764–13850)
+- [x] 12.3 The Erd{\H{o}}s--Ginzburg--Ziv Theorem (L13851–13946)
+- [x] 12.4 Schnirelmann Density and Finite Additive Bases (L13947–13996)
+- [x] 12.5 The Partition Function (L13997–14234)
+- [x] 12.6 Waring's Problem: The Case $k=2$ (L14235–14264)
+
+## 第 6 遍：Notation–§2 逐句重读（第 4b 遍未覆盖这部分）
+- [ ] Notation–§2（L73–962）
+
+## 终审
+- [ ] 把 diff 中每处改动放回上下文逐条复核（正确性、与上下文是否通顺、是否确实是改进）
 
 ## 收尾
 - [ ] 收尾（见"停止条件"）
