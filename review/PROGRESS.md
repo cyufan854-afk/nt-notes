@@ -25,6 +25,9 @@
 - 或日期到 2027-01-05（UTC）及之后：用当前结果收尾（SUMMARY 里注明完成到哪里），然后停用定时任务。
 - 收尾：写 SUMMARY.md（中文：总体结论，包括 Qwen "几乎无懈可击"的说法是否成立；diff 中每处修改的说明；需作者判断的条目），用 `git apply --check` 确认 diff 能应用到 nt.base.tex，commit 并 push，用 SendUserFile（status: proactive）把 nt-review.diff 和 SUMMARY.md 发给用户，本文件标记"已完成"。
 
+## 定时任务
+- ID：trig_01FQQzFUS6pNsfTVEP33GbBb（名称：nt.tex 自动审阅（每 5 小时）；cron `47 */5 * * *`，UTC 0/5/10/15/20 点 47 分触发，发回本会话）
+
 ## 状态
 - 当前阶段：第 1 遍（逐行通读）
 - 下一步：从 4.4 开始（L2525）
