@@ -30,7 +30,7 @@
 
 ## 状态
 - 当前阶段：第 1 遍（逐行通读）
-- 下一步：从 6.8 开始（L5944）
+- 下一步：从 7.1 开始（L6906）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -72,10 +72,10 @@
 - [x] 6.5 Carmichael Numbers (L5543–5600)
 - [x] 6.6 The Group-Theoretic Viewpoint}\label{subsec:6.6 (L5601–5803)
 - [x] 6.7 Group-Theoretic Results and a Generalization of Wilson's Theorem (L5804–5943)
-- [ ] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
-- [ ] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
-- [ ] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
-- [ ] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
+- [x] 6.8 Power Sums, Bernoulli Numbers, and the von Staudt--Clausen Theorem (L5944–6113)
+- [x] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
+- [x] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
+- [x] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
 - [ ] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
 - [ ] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
 - [ ] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
