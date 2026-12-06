@@ -128,6 +128,24 @@
  	Write $Q=A/B$ in lowest terms with $A,B\in\mathbb{Z}^+$.
  	If $B>1$, a prime divisor $q$ of $B$ would satisfy $q\nmid A$ and
  	$v_q(Q)=-v_q(B)<0$, a contradiction. Hence $B=1$, so $Q$ is an integer.
+@@ -3403,7 +3403,8 @@
+ 					theorem of arithmetic (Theorem~\ref{thm:2.3.3}), each prime divisor
+ 					$p$ of $d$ divides exactly one of $m$ and $n$. Its entire contribution
+ 					$p^{v_p(d)}$ goes into $d_1$ if $p\mid m$ and into $d_2$ if $p\mid n$.
+-					This determines $(d_1,d_2)$ uniquely. Hence
++					This determines $(d_1,d_2)$ uniquely; conversely, every pair with $d_1\mid m$ and $d_2\mid n$
++					gives the divisor $d_1d_2$ of $mn$, so $d\mapsto(d_1,d_2)$ is a bijection. Hence
+ 					$\tau(mn)=\tau(m)\tau(n)$ and $\sigma(mn)=\big(\sum_{d_1\mid
+ 							m}d_1\big)\big(\sum_{d_2\mid n}d_2\big)=\sigma(m)\sigma(n)$.
+ 					Since $\tau(1)=\sigma(1)=1$, both functions are multiplicative.
+@@ -6060,7 +6061,6 @@
+ 	$v_p(x)\ge0$. For $x,y\in\mathbb{Z}_{(p)}$, we have $x\equiv y\pmod{p}$ exactly when
+ 	$v_p(x-y)\ge1$.
+ 	Here we retain $v_p(0)=+\infty$, so these criteria include zero.
+-	Thus this terminology uses the same ring and congruence as before.
+ 		A rational number that is a $p$-integer for every prime $p$ lies in $\mathbb{Z}$:
+ 		writing such a number as $a/b$ in lowest terms with $b \ge 1$, we see that if a prime $p$ divided
+ 		$b$ then $v_p(b) \ge 1$ while $v_p(a) = 0$ (as $\gcd(a, b) = 1$), so $v_p(a/b) = -v_p(b) < 0$,
 @@ -6534,8 +6534,8 @@
  	\[
  		\Phi_n(x,y)\coloneqq\sum_{j=0}^{\varphi(n)}c_j x^j y^{\varphi(n)-j}\in\mathbb{Z}[x,y].
@@ -139,7 +157,18 @@
  	Then $a^{n} - b^{n} = \prod_{d \mid n} \Phi_d(a, b)$. When $b\neq0$,
  	the definition agrees with $b^{\varphi(n)}\Phi_n(a/b)$.
  \end{theorem}
-@@ -8496,7 +8496,7 @@
+@@ -7102,9 +7102,7 @@
+ 		\equiv x^{2} \pmod{p}$ and $b \equiv y^{2}$, then $ab \equiv (xy)^{2}$.
+ 
+ 	Next, let $a \in Q$. Multiplication by $a$ is a bijection of
+-	$\ZmodUnits{p}$ (its inverse is multiplication by $a^{-1}$,
+-	and $a^{-1}$ also lies in $Q$, since $a^{-1} \equiv a(a^{-1})^{2} \pmod{p}$ and the right-hand side is a
+-		product of the residue $a$ with a square). By the previous paragraph,
++	$\ZmodUnits{p}$ (its inverse is multiplication by $a^{-1}$). By the previous paragraph,
+ 	$aQ \subseteq Q$, and $|aQ| = |Q|$, so $aQ = Q$. Since multiplication
+ 		by $a$ permutes $\ZmodUnits{p} = Q \sqcup N$ and fixes the
+ 		subset $Q$ setwise, it must map $N$ onto $N$: for $b \in N$ we get $ab
+@@ -8496,7 +8494,7 @@
  					\[
  						N_i=p_i^{e_i-1}(p_i-1),\qquad d_i=\gcd(k,N_i).
  					\]
@@ -148,7 +177,7 @@
  					$\delta_{\mathrm{sgn}}=\gcd(k,2)$. For $\alpha\ge3$, write
  					uniquely
  					\[
-@@ -8506,7 +8506,6 @@
+@@ -8506,7 +8504,6 @@
  					\]
  					and put
  					\[
@@ -156,7 +185,7 @@
  						\delta_{\mathrm{cyc}}=\gcd(k,2^{\alpha-2}).
  					\]
  					Define
-@@ -12244,10 +12243,9 @@
+@@ -12244,10 +12241,9 @@
  			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
  			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
  			each such rational, so $\delta\coloneqq\min_{p/q\in S}\big|\alpha-\tfrac{p}{q}\big|>0$.

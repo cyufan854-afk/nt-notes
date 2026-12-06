@@ -20,6 +20,9 @@
 | F13 | 348 | 2.2 | 表述（可选） | 已改 | Definition 2.2.1 说明 lcm 存在时写了"so the set has a least element"，而说明 gcd 存在的前一句没有收尾；补上"so a greatest one exists"，两句平行 |
 | F14 | 430 | 2.2 | 表述（可选） | 已改 | Theorem 2.2.4 证明中 "one of a,b is zero" 的情形原文只说"follows directly"，补一句理由（此时 gcd=\|a\|，线性组合恰为 a 的倍数） |
 | F15 | 3061 | 4.7 | 表述（可选） | 已改 | Kummer 定理证明的最后一段重新证明了二项式系数是整数，但原文没说明这段的用意，读者会以为它是证明的必要部分；加一句说明这是附带结论，并指向 Theorem 3.5.1 |
+| F16 | 3406 | 5.1 | 表述（可选） | 已改 | Theorem 5.1.2(b) 证明只说明了每个因子 d 唯一对应一对 (d₁,d₂)，没说明每一对都给出 mn 的一个因子，而 τ、σ 的乘性要用双射；补上这一句（Theorem 5.1.3 的证明里就明确写了"is a bijection"） |
+| F17 | 6062 | 6.8 | 表述（可选） | 已改 | von Staudt–Clausen 定理证明开头 "Thus this terminology uses the same ring and congruence as before." 与第一句（已说明 p-integer 就是 Definition 3.5.1 的环）重复，且 "Thus" 无所承接；删去 |
+| F18 | 7105 | 7.2 | 表述（可选） | 已改 | Theorem 7.2.3 另证中"a⁻¹ 也属于 Q"的说明对论证没有用处（乘以 a 是单位群上的双射与 a⁻¹ 是否为剩余无关），删去以免读者以为它是必要步骤 |
 
 ## 详细说明
 
