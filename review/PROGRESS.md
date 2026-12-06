@@ -32,7 +32,7 @@
 ## 状态
 - 当前阶段：第 5 遍（对抗式复核证明；第 4b 遍已于 2026-12-06 完成，F22–F32）
 - 第 5 遍此前已抽查过的长证明：4.1.3、4.2.7、6.11.8、Pick 定理中的对角线论证（均无问题）
-- 下一步：第 5 遍从 7.1 开始（L6906）
+- 下一步：第 5 遍从 7.4 开始（L7432）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -439,9 +439,9 @@
 - [x] 6.9 Symmetric-Function Congruences and Fermat Quotients (L6114–6380)
 - [x] 6.10 A Polynomial Application of Primitive Roots: The Chevalley--Warning Theorem (L6381–6487)
 - [x] 6.11 Orders and Primitive Prime Factors: Zsigmondy's Theorem and Cyclotomic Polynomials (L6488–6903)
-- [ ] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
-- [ ] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
-- [ ] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
+- [x] 7.1 Quadratic Residues and Euler's Criterion (L6906–6997)
+- [x] 7.2 The Legendre Symbol and the Supplementary Laws (L6998–7287)
+- [x] 7.3 Gauss's Lemma and Half-Systems (L7288–7431)
 - [ ] 7.4 Wilson Pairing and Square Roots of $-1$ (L7432–7573)
 - [ ] 7.5 The Law of Quadratic Reciprocity and Its Applications (L7574–7888)
 - [ ] 7.6 Jacobi and Kronecker Symbols; Taking Square Roots (L7889–8233)
