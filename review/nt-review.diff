@@ -321,6 +321,19 @@
  	value $t=\frac{a+b}{2}$ corresponding to $(a,b)$
  	satisfies $t<\frac{n+1}{2}$. Therefore $t^*\le t<\frac{n+1}{2}$, so
  	$t^*\neq\frac{n+1}{2}$. By the bijection, $t^*$ corresponds to a
+@@ -12073,9 +12066,9 @@
+ 	$h\in\mathbb{Z}[t]$. Thus $g(t)\coloneqq1+Qt\,h(t)\equiv1\pmod{Q}$, so
+ 	$\gcd(g(t), Q)=1$; and since $f$ is nonconstant, $g$ is nonconstant,
+ 	so $|g(t)|>1$ for all large $|t|$. Choose such an integer $t$ with the same sign as $c$, so that the
+-	argument $cQt$ is a positive integer. Any prime $q\mid g(t)$ then divides
+-	$f(cQt)$ yet is coprime to $Q$, so $q\notin\{q_1,\ldots,q_r\}$, a
+-	contradiction, since $f(cQt)=c\,g(t)\neq0$. This proves that infinitely many primes divide nonzero values of $f$ at positive integers.
++	argument $cQt$ is a positive integer. Then $f(cQt)=c\,g(t)$ is a nonzero value of $f$, and any
++	prime $q\mid g(t)$ divides it yet is coprime to $Q$, so $q\notin\{q_1,\ldots,q_r\}$, a
++	contradiction. This proves that infinitely many primes divide nonzero values of $f$ at positive integers.
+ \end{proof}
+ \begin{theorem}[Mertens's first theorem]\label{thm:9.6.9} As $x\to\infty$,
+ 	we have $\sum_{p \le x} \tfrac{\ln p}{p} = \ln x + O(1)$.
 @@ -12244,10 +12237,9 @@
  			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
  			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for

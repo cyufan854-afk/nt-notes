@@ -31,7 +31,7 @@
 
 ## 状态
 - 当前阶段：第 4b 遍（§3–§12 逐句重读）
-- 下一步：第 4b 遍从 9.6 开始（L11783）
+- 下一步：第 4b 遍从 10.1 开始（L12228）
 - 更正：2026-12-06 在对话里说"读完了第 1–4 节"不准确；实际读完的是到 4.3 末（L2524），4.4 只读了开头。
 
 ## 第 1 遍：逐小节通读
@@ -371,8 +371,8 @@
 - [x] 9.3 The Lucas--Lehmer Test (L11570–11633)
 - [x] 9.4 The Strong Probable-Prime Test (Miller--Rabin) (L11634–11702)
 - [x] 9.5 Factorization Methods: Fermat, Pollard $p-1$, and Congruent Squares (L11703–11782)
-- [ ] 9.6 Elementary Estimates (L11783–12155)
-- [ ] 9.7 Sieve Methods (L12156–12225)
+- [x] 9.6 Elementary Estimates (L11783–12155)
+- [x] 9.7 Sieve Methods (L12156–12225)
 - [ ] 10.1 Rational Approximation (L12228–12393)
 - [ ] 10.2 Beatty Sequences (L12394–12511)
 - [ ] 10.3 Continued Fractions (L12512–12849)
