@@ -69,9 +69,9 @@
 | 定理 2.6.1 | 893 | 陈述改写后只剩 “所有解都有这个形式”，丢了 “每个 $t$ 都给出解”（证明里两个方向都证了） | “the integer solutions are exactly the pairs $(x,y)$ given by …” |
 | 定理 8.2.2 | 9929 | 陈述新增了 “gcd 在相差单位的意义下唯一”，证明里没有对应的一句 | 补 “Any two greatest common divisors divide each other, so they differ by a unit factor.” |
 
-## 五、没有动、留给你决定的
+## 五、作者决定保留的
 
-定理 7.10.3 证明中 “Both facts are elementary …” 那段（第 9044 行起），又证明了一遍 Notation 里已经约定可以直接用的线性代数事实。删去更短，保留更自足。
+定理 7.10.3 证明中 “Both facts are elementary …” 那段（第 9044 行起），又证明了一遍 Notation 里已经约定可以直接用的线性代数事实。作者 2026-12-23 决定**保留**，正文没有改动，以后审阅不用再提。
 
 ## 检查
 
