@@ -81,7 +81,11 @@ We write $\mathbb{Z}^+=\{1,2,3,\ldots\}$ and $\mathbb{Z}_{\ge0}=\{0,1,2,\ldots\}
 We avoid the ambiguous notation $\mathbb{N}$.
 Empty sums and products have values $0$ and $1$, respectively.
 Throughout these notes, the indices in $\sum_{d\mid n}$ and $\prod_{d\mid n}$
-range over the positive divisors of $n$.
+range over the positive divisors of $n$. In Section~\ref{sec:5}, all divisors are positive.
+For real $x$, the sum $\sum_{n\le x}$ runs over the positive integers $n\le x$;
+in sums and products indexed by $p\le x$, the index $p$ runs over primes only.
+When an integer is called a sum of squares, the squares are squares of integers;
+they may repeat and may be zero.
 In polynomial and formal power-series evaluation, we set $x^0=1$ even at $x=0$.
 
 \textbf{Assumed background.}
@@ -3358,9 +3362,7 @@ Write the equation as $2^{y}+1=3^{x}$. Reduction modulo $3$
 \end{proof}
 \clearpage
 
-\section{Arithmetic Functions}
-
-Unless otherwise stated, divisors in this section are positive.
+\section{Arithmetic Functions}\label{sec:5}
 
 \subsection{Divisor Functions and Basic Divisor-Sum Identities}
 
@@ -4318,8 +4320,6 @@ Both sides equal
 	as $k - v \ge 2$.
 \end{proof}
 \subsection{Average Orders of Arithmetic Functions}
-
-In this subsection, $\sum_{n\le x}$ denotes a sum over positive integers $n\le x$.
 
 \begin{definition}[asymptotic notation]\label{def:5.7.1} Let $u$ and $v$ be complex-valued functions of a real variable $x$, defined for all sufficiently large $x$.
 	We write $u(x)\sim v(x)$ if $u(x)/v(x)\to1$ as $x\to\infty$, and
@@ -6938,14 +6938,10 @@ Theorems~\ref{thm:4.8.3} and~\ref{thm:4.8.6}.
 	has a solution, $a$ is called a quadratic residue modulo $m$; if it
 	has none, $a$ is called a quadratic nonresidue modulo $m$. In these notes neither term applies when $\gcd(a,m)>1$, even if $a$ is a square modulo $m$.
 	When discussing squares, we abbreviate these terms to \emph{residue}
-	and \emph{nonresidue}.
+	and \emph{nonresidue}. For an odd prime modulus $p$, the condition
+	$\gcd(a, p) = 1$ reads $p \nmid a$, so the classification of the $p-1$
+	nonzero classes into residues and nonresidues is exhaustive.
 \end{definition}
-
-For the rest of this subsection, the modulus is an odd prime $p$,
-so the condition $\gcd(a, p) = 1$ for an integer $a$ reads $p \nmid a$,
-and the classification of the $p-1$ nonzero classes into residues
-and nonresidues is exhaustive.
-
 \begin{theorem}\label{thm:7.1.1} Let $a,b,c\in\mathbb{Z}$, and let $p$ be an odd prime with $p \nmid a$. The congruence
 	$ax^{2} + bx + c \equiv 0 \pmod{p}$ is solvable if and only if the
 	discriminant $d = b^{2} - 4ac$ is a quadratic residue modulo $p$ or
@@ -9420,9 +9416,6 @@ structure of $\ZmodUnits{2^e}$]
 
 \subsection{Sums of Squares and Gauss's Binomial Congruence}
 
-Unless stated otherwise, the squares in this subsection are squares of integers.
-They may repeat and may be zero.
-
 \begin{theorem}[Thue's lemma]\label{thm:8.1.1} Let $p$ be a prime
 	and let $a\in\mathbb{Z}$ with $\gcd(a,p)=1$. Then there exist integers $x, y$ with $0<|x|<\sqrt{p}$
 	and $0<|y|<\sqrt{p}$ such that $x \equiv a y \pmod{p}$.
@@ -11828,7 +11821,6 @@ criterion] Assume $a^{(n-1)/2}\equiv-1\pmod{n}$ and write $n-1=2^{m}h$
 
 \begin{definition}[prime-counting function and enumeration of primes]\label{def:9.6.1} For real $x\ge0$, let $\pi(x)$ denote the number of primes not exceeding $x$. We write
 	$p_1=2<p_2=3<p_3=5<\cdots$ for the primes in increasing order.
-	In sums and products indexed by $p\le x$, the index $p$ runs over primes only.
 \end{definition}
 \begin{theorem}\label{thm:9.6.1}
 	For every real $x\ge2$,
@@ -14049,9 +14041,6 @@ multiplicity). The base case $n = 1$ is trivial, and the
 \end{proof}
 \subsection{The Partition Function}
 
-In this subsection, $\lambda$ denotes a partition, unrelated to the Carmichael function
-$\lambda(m)$ of Definition~\ref{def:6.4.1}.
-
 \begin{definition}[partition function]\label{def:12.5.1} For an integer
 	$n\ge1$, let $p(n)$ be the number of partitions of $n$, that is, the number of ways to write $n$ as an unordered
 	sum of positive integers, called the parts. The empty partition is the unique partition
@@ -14225,6 +14214,8 @@ occurring with
 	$1\le j\le\lambda_1$; thus trailing zeros are omitted. Its Ferrers
 	diagram is the transpose of the diagram of $\lambda$. The empty
 	partition has an empty Ferrers diagram and is its own conjugate.
+	In this subsection, $\lambda$ denotes a partition, unrelated to the Carmichael function
+	$\lambda(m)$ of Definition~\ref{def:6.4.1}.
 \end{definition}
 \begin{theorem}\label{thm:12.5.5} For every $n\ge1$ and every partition
 	$\lambda$ of $n$, the conjugate $\lambda'$ (Definition~\ref{def:12.5.2}) is again a partition of $n$; one has

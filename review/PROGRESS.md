@@ -20,6 +20,7 @@
 - 通读和引用行号一律以 nt.base.tex 为准（行号稳定）；修改用精确字符串替换写进 nt.tex。
 - 能用程序验证的就验证（数值例子、小规模穷举检验定理陈述、公式），脚本放在 scratchpad 里，不要提交。
 - 每完成一块（约 300–600 行或一个小节）就：更新 findings.md，重新生成 diff；若 nt.tex 有改动，用 pdflatex 编译两遍，确认 0 错误、0 未定义引用（缺 TeX 时先 `apt-get update`，再装 texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern）；更新本文件的进度；commit（带会话规定的署名行）并 push 到 origin claude/adoring-carson-y5b40c。这样一轮随时被额度打断也不会丢进度。
+- 作者规则（2026-12-23）：Notation and Conventions 之后，正文只能写在 theorem / definition / proof / altproof 里，不能有单独成段的文字，也不新增别的环境；Notation and Conventions 之外不允许前向引用。详见 `2026-12-23/MERGE-NOTES.md` 第六节
 
 ## 停止条件
 - 第 4b 遍、第 5 遍、第 6 遍和终审全部完成：收尾，然后停用定时任务。
