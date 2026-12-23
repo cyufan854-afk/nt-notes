@@ -1,0 +1,468 @@
+--- a/nt.tex
++++ b/nt.tex
+@@ -80,6 +80,8 @@
+ We write $\mathbb{Z}^+=\{1,2,3,\ldots\}$ and $\mathbb{Z}_{\ge0}=\{0,1,2,\ldots\}$.
+ We avoid the ambiguous notation $\mathbb{N}$.
+ Empty sums and products have values $0$ and $1$, respectively.
++Throughout these notes, the indices in $\sum_{d\mid n}$ and $\prod_{d\mid n}$
++range over the positive divisors of $n$.
+ In polynomial and formal power-series evaluation, we set $x^0=1$ even at $x=0$.
+ 
+ \textbf{Assumed background.}
+@@ -92,9 +94,9 @@
+ 		$\binom{n}{k}$ counts the $k$-element subsets of an $n$-element set; in particular,
+ 		$\binom{n}{0}=1$ and $\binom{n}{k}=0$ when $k>n$.
+ 		For a finite set $S$, both $|S|$ and $\#S$ denote its cardinality.
+-		We use the pigeonhole principle in its finite and infinite forms. If infinitely
+-		many objects are distributed among finitely many classes, some class contains
+-		infinitely many of them. We also use the equivalence of injectivity and
++		We use the pigeonhole principle in its finite and infinite forms; the infinite form
++		says that if infinitely many objects are distributed among finitely many classes,
++		some class contains infinitely many of them. We also use the equivalence of injectivity and
+ 		surjectivity for maps between finite sets of equal size.
+ 	\item \emph{Algebra.} Elementary complex arithmetic, the real and imaginary parts $\operatorname{Re}z$ and
+ 	$\operatorname{Im}z$, conjugation, absolute values, and the triangle inequality; Euler's formula $e^{i\theta}=\cos\theta+i\sin\theta$ for real $\theta$ (so
+@@ -107,8 +109,8 @@
+ 		We also assume basic finite-dimensional linear algebra, including bases,
+ 		matrices, trace, determinant, eigenvalues, and eigenvectors. For a complex matrix $A$,
+ 		we write $A^*=\overline{A}^{\mathsf{T}}$ for its conjugate transpose. A square complex matrix $A$ is unitary if $A^*A=I$.
+-		We use the Leibniz formula, multiplicativity,
+-		and the behavior of determinants under transpose, conjugation, and elementary row operations.
++		We use the Leibniz formula for determinants, their multiplicativity,
++		and their behavior under transpose, conjugation, and elementary row operations.
+ 	\item \emph{Analysis.} Limits, continuity, differentiation, and integration of functions of one real
+ 	variable, together with the mean value theorem and the AM--GM inequality.
+ 		We use rearrangement of absolutely convergent series and interchange of sums in absolutely convergent double series.
+@@ -318,7 +320,7 @@
+ 	we have $v=\lfloor q/d\rfloor\ge0$. Now $N=(du+1)q=d(uq+v)+r$,
+ 	so uniqueness of the remainder gives $r=d-1$. Thus $q=dv+d-1\ge d-1>1$.
+ 	Also $q<N$ because $p>1$, so the induction hypothesis applied to $q$
+-	gives the required prime factor of $N$.
++	gives a prime factor of $q$ of the required form, and it divides $N$ because $q\mid N$.
+ 
+ 	Suppose $p_1,\ldots,p_k$ ($k\ge1$, as $3$ is such a prime) were all the primes
+ 	of the form $4m+3$, and set $N=4p_1\cdots p_k-1$. Then $N>1$ and $N$ is odd. Since
+@@ -341,7 +343,7 @@
+ 	divisible by both $a$ and $b$. By convention, $\gcd(0, 0)=0$ and $\lcm(0, n)=\lcm(n, 0)=0$
+ 	for every integer $n$; in particular, $\lcm(0, 0)=0$.
+ 	When $a,b$ are not both zero, the positive common divisors include $1$ and are bounded by the absolute
+-	value of any nonzero input (Theorem~\ref{thm:1.1.1}). For nonzero $a,b$,
++	value of any nonzero input (Theorem~\ref{thm:1.1.1}), so a greatest one exists. For nonzero $a,b$,
+ 	the positive common multiples include $|ab|$, so the set has a least element by well-ordering.
+ \end{definition}
+ \begin{definition}[coprime]\label{def:2.2.2} Integers $a$ and $b$ are
+@@ -423,8 +425,8 @@
+ \begin{proof}
+ Replacing $a,b$ by $|a|,|b|$ changes neither their gcd nor the set of
+ 		integer linear combinations: negating an input is compensated by
+-		negating its coefficient. If either $a$ or $b$ is zero, the assertion
+-		follows directly. We may therefore assume $a,b>0$.
++		negating its coefficient. If one of $a,b$ is zero, say $b=0$, then $\gcd(a,b)=|a|$ and the
++		integers $ax+by$ are exactly the multiples of $a$, so the assertion holds. We may therefore assume $a,b>0$.
+ 
+ 		Run the Euclidean algorithm (Theorem~\ref{thm:2.2.2}) with $r_0=a$ and $r_1=b$.
+ 		For $i\ge1$ with $r_i>0$, let $q_i$ be the quotient on dividing $r_{i-1}$ by $r_i$
+@@ -888,7 +890,7 @@
+ \begin{theorem}\label{thm:2.6.1}
+ 	Let $a,b,c\in\mathbb{Z}$ with $a,b$ not both zero, and let $d=\gcd(a, b)$. Then
+ 	$ax+by=c$ has an integer solution if and only if $d\mid c$. If $(x_0,y_0)$ is one such
+-	solution, all integer solutions are of the form
++	solution, the integer solutions are exactly the pairs $(x,y)$ given by
+ 	$x=x_0+\tfrac{b}{d}t,\ y=y_0-\tfrac{a}{d}t$ for $t\in\mathbb{Z}$.
+ 	In the excluded case $a=b=0$, every integer pair is a solution if $c=0$,
+ 	and there are no solutions otherwise.
+@@ -1119,10 +1121,11 @@
+ 
+ 	The group of units $\ZmodUnits{n}$ consists of the classes admitting
+ 	a multiplicative inverse; equivalently, by Theorem~\ref{thm:3.2.1},
+-	it consists of the classes of integers coprime to $n$. The residue class of $1$
+-	is a unit. Inverses of units are units. If $u$ and $v$ are units, then
+-	$uv$ is a unit with inverse $v^{-1}u^{-1}$, since $(uv)(v^{-1}u^{-1})=1$.
+-	Associativity is inherited from $\mathbb{Z}_n$.
++	it consists of the classes of integers coprime to $n$. These classes form a group
++	under multiplication: the residue class of $1$
++	is a unit, inverses of units are units, and if $u$ and $v$ are units, then
++	$uv$ is a unit with inverse $v^{-1}u^{-1}$, since $(uv)(v^{-1}u^{-1})=1$;
++	associativity is inherited from $\mathbb{Z}_n$.
+ 
+ 	For a prime $p$, write $\mathbb{F}_p=\mathbb{Z}/p\mathbb{Z}$ and
+ 	$\mathbb{F}_p^\times=\ZmodUnits{p}$.
+@@ -2036,11 +2039,12 @@
+ \subsection{Base Representations and Lucas's Theorem}
+ 
+ \begin{definition}[base-$b$ representation]\label{def:4.1.1} Let $b\ge2$ be an integer.
+-	A base-$b$ representation of $n\in\mathbb{Z}^+$ is an expression
++	A base-$b$ representation of a nonnegative integer $n$ is an expression
+ 	$n=\sum_{i=0}^{k}d_i b^i$, where $k\in\mathbb{Z}_{\ge0}$,
+-	$d_i\in\{0,1,\ldots,b-1\}$ for every $i$, and $d_k\neq0$.
+-	We write $n=(d_kd_{k-1}\cdots d_0)_b$. For $n=0$, the representation is
+-	$(0)_b$, with $k=0$ and $d_0=0$. Each $d_i$ occupies one digit position, numbered from the right starting at $0$.
++	$d_i\in\{0,1,\ldots,b-1\}$ for every $i$, and $d_k\neq0$ when $n>0$,
++	whereas $k=0$ and $d_0=0$ when $n=0$.
++	We write $n=(d_kd_{k-1}\cdots d_0)_b$ (so $0=(0)_b$).
++	Each $d_i$ occupies one digit position, numbered from the right starting at $0$.
+ 	For $b>10$, we write each digit value in decimal and separate the values by commas. For example, $(1,10)_{16}=26$.
+ \end{definition}
+ \begin{theorem}\label{thm:4.1.1} Let $b\ge2$ be an integer. Every integer $n \ge 0$ has a
+@@ -2150,6 +2154,7 @@
+ 	Keeping the earlier digits, replacing $d_\ell$ by $d_\ell-1$, and replacing
+ 	all later zeros by $b-1$ gives a second expansion, since
+ 	$\sum_{i>\ell}(b-1)b^{-i}=b^{-\ell}$.
++	It remains to show that these are the only two expansions.
+ 	First, there is only one terminating digit sequence: for any two such sequences,
+ 	choose a positive integer $K$ such that all their digits after position $K$ are zero. Their first
+ 	$K$ digits represent the same integer $b^Kx$ in base $b$.
+@@ -2509,9 +2514,7 @@
+ 	\]
+ 	Interchanging $m$ and $n$ in the same calculation evaluates the second sum.
+ 	The result is unchanged because $mn$, $m+n$, and $d=\gcd(m,n)$ are unchanged,
+-	and $x_0=x\bmod d$. When $m=1$, we have $d=1$, and the formula becomes
+-	$\sum_{i=0}^{n-1}\lfloor x/n+i/n\rfloor=x$; this is
+-	Theorem~\ref{thm:4.3.3} with the argument $x/n$ and $n$ summands.
++	and $x_0=x\bmod d$.
+ \end{proof}
+ \subsection{Base-\texorpdfstring{$m$}{m} Expansions of Fractions: Digits, Remainders, and Periodicity}
+ 
+@@ -3187,7 +3190,7 @@
+ \begin{theorem}[lifting the exponent, $p=2$, $n=2$]\label{thm:4.8.5}
+ 	Let $a,b$ be odd integers with $a\neq\pm b$. Then
+ 	$v_2(a^2-b^2)=v_2(a-b)+v_2(a+b)$; when $4\mid(a-b)$, this is
+-	$v_2(a-b)+1$; otherwise it is $v_2(a+b)+1$.
++	$v_2(a-b)+1$; when $4\nmid(a-b)$, it is $v_2(a+b)+1$.
+ \end{theorem}
+ 
+ \begin{proof} Since $a\neq\pm b$, both $a-b$ and $a+b$
+@@ -3357,6 +3360,8 @@
+ 
+ \section{Arithmetic Functions}
+ 
++Unless otherwise stated, divisors in this section are positive.
++
+ \subsection{Divisor Functions and Basic Divisor-Sum Identities}
+ 
+ \begin{definition}[arithmetic function and multiplicative function]\label{def:5.1.1} An
+@@ -3376,9 +3381,6 @@
+ \end{proof}
+ \begin{definition}[$\tau$ and $\sigma$]\label{def:5.1.2} For $n \in \mathbb{Z}^+$, put
+ 	$\tau(n) = \sum_{d \mid n} 1$ and $\sigma(n) = \sum_{d \mid n} d$.
+-	Unless otherwise stated, divisors in this section are positive.
+-	Throughout these notes, the indices in $\sum_{d\mid n}$ and $\prod_{d\mid n}$
+-	range over the positive divisors of $n$.
+ \end{definition}
+ \begin{theorem}\label{thm:5.1.2}\statementitems
+ 	\begin{enumerate}[label={(\alph*)}]
+@@ -3405,7 +3407,8 @@
+ 					theorem of arithmetic (Theorem~\ref{thm:2.3.3}), each prime divisor
+ 					$p$ of $d$ divides exactly one of $m$ and $n$. Its entire contribution
+ 					$p^{v_p(d)}$ goes into $d_1$ if $p\mid m$ and into $d_2$ if $p\mid n$.
+-					This determines $(d_1,d_2)$ uniquely. Hence
++					This determines $(d_1,d_2)$ uniquely; conversely, every pair with $d_1\mid m$ and $d_2\mid n$
++					gives the divisor $d_1d_2$ of $mn$, so $d\mapsto(d_1,d_2)$ is a bijection. Hence
+ 					$\tau(mn)=\tau(m)\tau(n)$ and $\sigma(mn)=\big(\sum_{d_1\mid
+ 							m}d_1\big)\big(\sum_{d_2\mid n}d_2\big)=\sigma(m)\sigma(n)$.
+ 					Since $\tau(1)=\sigma(1)=1$, both functions are multiplicative.
+@@ -3949,8 +3952,8 @@
+ 		=\sum_{d\mid n}\mu(d)m^{n/d}.
+ 	\]
+ 	If a word has least cyclic period $d$, its distinct rotations are the
+-	$d$ shifts by $0,1,\ldots,d-1$. Thus each class of words identified by
+-	rotation has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
++	$d$ shifts by $0,1,\ldots,d-1$. Thus the rotation class of such a word
++	has exactly $d$ elements. In particular, $L_m(n)=A_m(n)/n$.
+ 	For each $d\mid n$, the $A_m(d)$ words of length $n$ with least cyclic
+ 	period $d$ form $A_m(d)/d$ such classes. Hence
+ 	\[
+@@ -4316,6 +4319,8 @@
+ \end{proof}
+ \subsection{Average Orders of Arithmetic Functions}
+ 
++In this subsection, $\sum_{n\le x}$ denotes a sum over positive integers $n\le x$.
++
+ \begin{definition}[asymptotic notation]\label{def:5.7.1} Let $u$ and $v$ be complex-valued functions of a real variable $x$, defined for all sufficiently large $x$.
+ 	We write $u(x)\sim v(x)$ if $u(x)/v(x)\to1$ as $x\to\infty$, and
+ 	$u(x)=o(v(x))$ if $u(x)/v(x)\to0$ as $x\to\infty$; in both cases $v(x)$ is
+@@ -4328,8 +4333,7 @@
+ 	held fixed as the asymptotic variable tends to infinity. The bounds are uniform in any other parameters
+ 	in their specified ranges. A constant independent of all parameters is called absolute.
+ \end{definition}
+-\begin{definition}[average order]\label{def:5.7.2} In this subsection,
+-	$\sum_{n\le x}$ denotes a sum over positive integers $n\le x$.
++\begin{definition}[average order]\label{def:5.7.2}
+ 	An arithmetic function $g$ is an average order of an arithmetic function $f$ if
+ 	$\sum_{n\le x}f(n)\sim\sum_{n\le x}g(n)$ as $x\to\infty$, in the sense of Definition~\ref{def:5.7.1}.
+ 	In particular, $\sum_{n\le x}g(n)$ must be nonzero for all sufficiently large $x$.
+@@ -6071,7 +6075,6 @@
+ 	$v_p(x)\ge0$. For $x,y\in\mathbb{Z}_{(p)}$, we have $x\equiv y\pmod{p}$ exactly when
+ 	$v_p(x-y)\ge1$.
+ 	Here we retain $v_p(0)=+\infty$, so these criteria include zero.
+-	Thus this terminology uses the same ring and congruence as before.
+ 		A rational number that is a $p$-integer for every prime $p$ lies in $\mathbb{Z}$:
+ 		writing such a number as $a/b$ in lowest terms with $b \ge 1$, we see that if a prime $p$ divided
+ 		$b$ then $v_p(b) \ge 1$ while $v_p(a) = 0$ (as $\gcd(a, b) = 1$), so $v_p(a/b) = -v_p(b) < 0$,
+@@ -6934,11 +6937,15 @@
+ 	$a$ be an integer with $\gcd(a, m) = 1$. If $x^{2} \equiv a \pmod{m}$
+ 	has a solution, $a$ is called a quadratic residue modulo $m$; if it
+ 	has none, $a$ is called a quadratic nonresidue modulo $m$. In these notes neither term applies when $\gcd(a,m)>1$, even if $a$ is a square modulo $m$.
+-	When discussing squares, we abbreviate these terms to \emph{residue} and \emph{nonresidue}. For the rest of this subsection, the modulus is an odd prime
+-	$p$, so the condition $\gcd(a, p) = 1$ reads $p \nmid a$, and the
+-	classification of the $p-1$ nonzero classes into residues and
+-	nonresidues is exhaustive.
++	When discussing squares, we abbreviate these terms to \emph{residue}
++	and \emph{nonresidue}.
+ \end{definition}
++
++For the rest of this subsection, the modulus is an odd prime $p$,
++so the condition $\gcd(a, p) = 1$ for an integer $a$ reads $p \nmid a$,
++and the classification of the $p-1$ nonzero classes into residues
++and nonresidues is exhaustive.
++
+ \begin{theorem}\label{thm:7.1.1} Let $a,b,c\in\mathbb{Z}$, and let $p$ be an odd prime with $p \nmid a$. The congruence
+ 	$ax^{2} + bx + c \equiv 0 \pmod{p}$ is solvable if and only if the
+ 	discriminant $d = b^{2} - 4ac$ is a quadratic residue modulo $p$ or
+@@ -7128,9 +7135,7 @@
+ 		\equiv x^{2} \pmod{p}$ and $b \equiv y^{2}$, then $ab \equiv (xy)^{2}$.
+ 
+ 	Next, let $a \in Q$. Multiplication by $a$ is a bijection of
+-	$\ZmodUnits{p}$ (its inverse is multiplication by $a^{-1}$,
+-	and $a^{-1}$ also lies in $Q$, since $a^{-1} \equiv a(a^{-1})^{2} \pmod{p}$ and the right-hand side is a
+-		product of the residue $a$ with a square). By the previous paragraph,
++	$\ZmodUnits{p}$ (its inverse is multiplication by $a^{-1}$). By the previous paragraph,
+ 	$aQ \subseteq Q$, and $|aQ| = |Q|$, so $aQ = Q$. Since multiplication
+ 		by $a$ permutes $\ZmodUnits{p} = Q \sqcup N$ and fixes the
+ 		subset $Q$ setwise, it must map $N$ onto $N$: for $b \in N$ we get $ab
+@@ -7996,7 +8001,7 @@
+ 	integer. Define sequences of integers $(n_i)$, $(a_i)$, $(e_i)$, and
+ 	$(u_i)$ recursively, starting with
+ 	\[
+-		n_0 = n, \qquad a_0 = a \bmod n_0,
++		n_0 = n, \qquad a_0 = a \bmod n_0 \quad (0\le a_0<n_0),
+ 	\]
+ 	and, as long as $n_i > 1$ and $a_i \neq 0$, write the unique
+ 	factorization
+@@ -8384,7 +8389,7 @@
+ 					$\tfrac{p-1}{3}$ cubic residues. An integer $a$ with $p\nmid a$
+ 					is a cubic residue if and only if $a^{(p-1)/3} \equiv 1\pmod{p}$.
+ 					In that case, the three cube roots are $x_0, \omega x_0, \omega^{2} x_0$,
+-					where $x_0$ is any cube root of $a$ and $\omega$ is a primitive cube root of unity modulo $p$.
++					where $x_0$ is any cube root of $a$ modulo $p$ and $\omega$ is a primitive cube root of unity modulo $p$.
+ 	\end{enumerate}
+ \end{theorem}
+ 
+@@ -8519,7 +8524,7 @@
+ 					\[
+ 						N_i=p_i^{e_i-1}(p_i-1),\qquad d_i=\gcd(k,N_i).
+ 					\]
+-					For $\alpha=2$, put
++					Also put
+ 					$\delta_{\mathrm{sgn}}=\gcd(k,2)$. For $\alpha\ge3$, write
+ 					uniquely
+ 					\[
+@@ -8529,7 +8534,6 @@
+ 					\]
+ 					and put
+ 					\[
+-						\delta_{\mathrm{sgn}}=\gcd(k,2),\qquad
+ 						\delta_{\mathrm{cyc}}=\gcd(k,2^{\alpha-2}).
+ 					\]
+ 					Define
+@@ -8644,8 +8648,8 @@
+ 						2^t,\qquad 2^{t+1},\qquad 2^{t+2}
+ 					\]
+ 					according as $\alpha\le1$, $\alpha=2$, or $\alpha\ge3$.
+-		\item (unit quadratic residues) For an odd prime $p$ and
+-					an integer $e\ge1$, there are exactly $\varphi(p^e)/2$ unit quadratic
++		\item (quadratic residues) For an odd prime $p$ and
++					an integer $e\ge1$, there are exactly $\varphi(p^e)/2$ quadratic
+ 					residues modulo $p^e$, and they are precisely the roots of
+ 					\[
+ 						x^{\varphi(p^e)/2}\equiv1\pmod{p^e}.
+@@ -8720,7 +8724,7 @@
+ 		\iff 2\mid j.
+ 	\]
+ 	Thus the roots of this congruence are exactly the $N/2$ even powers
+-	of $g$, which are precisely the unit quadratic residues.\qedhere
++	of $g$, which are precisely the quadratic residues.\qedhere
+ 	\end{enumerate}
+ \end{proof}
+ \begin{altproof}[Alternative proof of the power-of-$2$ part of Theorem~\ref{thm:7.8.4} via the
+@@ -9416,6 +9420,9 @@
+ 
+ \subsection{Sums of Squares and Gauss's Binomial Congruence}
+ 
++Unless stated otherwise, the squares in this subsection are squares of integers.
++They may repeat and may be zero.
++
+ \begin{theorem}[Thue's lemma]\label{thm:8.1.1} Let $p$ be a prime
+ 	and let $a\in\mathbb{Z}$ with $\gcd(a,p)=1$. Then there exist integers $x, y$ with $0<|x|<\sqrt{p}$
+ 	and $0<|y|<\sqrt{p}$ such that $x \equiv a y \pmod{p}$.
+@@ -9435,8 +9442,6 @@
+ \end{proof}
+ \begin{theorem}[Fermat's two-square theorem]\label{thm:8.1.2} An
+ 	odd prime $p$ is a sum of two squares if and only if $p \equiv 1 \pmod{4}$.
+-	Unless stated otherwise, the squares in this subsection are squares of integers.
+-	They may repeat and may be zero.
+ \end{theorem}
+ 
+ \begin{proof} ($\Rightarrow$) Modulo $4$, a square is $0$
+@@ -9550,7 +9555,8 @@
+ 
+ \begin{proof} The Brahmagupta--Fibonacci identity $(a^2 +
+ 		b^2)(c^2 + d^2) = (ac - bd)^2 + (ad + bc)^2$, which follows by expanding both sides, shows that a product of sums
+-	of two squares is a sum of two squares. ($\Leftarrow$) Write $n=k^2m$, where $m$ is squarefree and every prime divisor
++	of two squares is a sum of two squares. ($\Leftarrow$) Since $v_p(n)$ is even for every prime $p\equiv3\pmod{4}$, we can write
++	$n=k^2m$, where $m$ is squarefree and every prime divisor
+ 	of $m$ is either $2$ or congruent to $1$ modulo $4$. Since $2
+ 		= 1^2 + 1^2$ and each such odd prime is a sum of two squares (Theorem~\ref{thm:8.1.2}), $m = u^2 +
+ 		v^2$ (including $m=1=1^2+0^2$), so $n = (ku)^2 + (kv)^2$. ($\Rightarrow$) Suppose
+@@ -9920,6 +9926,7 @@
+ 	divides $\delta$, so $\delta$ is a greatest common divisor and
+ 	B{\'e}zout's identity holds in $\mathbb{Z}[i]$. If $\beta=0$,
+ 	take $\delta=\alpha=1\cdot\alpha+0\cdot\beta$, including $\alpha=0$.
++	Any two greatest common divisors divide each other, so they differ by a unit factor.
+ 
+ 	Every Gaussian prime is irreducible. Indeed, if a Gaussian prime
+ 	$\pi$ satisfies $\pi=\alpha\beta$, then $\pi\mid\alpha$ or
+@@ -10096,8 +10103,8 @@
+ \begin{proof} Suppose $x^{4}+y^{4}=z^{2}$ has a positive solution. Among all positive solutions, choose one
+ 	with $z$ minimal. If a prime $q$ divided both $x$ and $y$, then $q^{4}\mid
+ 		z^{2}$, so $q^{2}\mid z$ and $(x/q,\,y/q,\,z/q^{2})$ would be a smaller
+-	solution; hence $\gcd(x, y)=1$ and $(x^{2},y^{2},z)$ is a primitive
+-	Pythagorean triple. In the primitive triple $(x^{2},y^{2},z)$, exactly one of $x^{2},y^{2}$ is
++	solution; hence $\gcd(x, y)=1$, so $(x^{2},y^{2},z)$ is a primitive
++	Pythagorean triple and exactly one of $x^{2},y^{2}$ is
+ 	even; relabel the two legs so that $y$ is the even one (then $x$ is odd). By
+ 	Theorem~\ref{thm:8.4.1} applied to $(y^{2},x^{2},z)$, there are coprime $a>b\ge1$ of opposite parity with $x^{2}=a^{2}-b^{2}$,
+ 	$y^{2}=2ab$, $z=a^{2}+b^{2}$. From $x^{2}+b^{2}=a^{2}$ with $\gcd(a, b)=1$ we get a second
+@@ -10195,16 +10202,13 @@
+ 		y)=(\alpha\delta-\beta\gamma)x=x$ and $\alpha(\gamma x+\delta
+ 		y)-\gamma(\alpha x+\beta y)=(\alpha\delta-\beta\gamma)y=y$, so
+ 	$\ell\mid\gcd(x, y)=1$, a contradiction; hence $T$ preserves
+-	primitivity. Conversely, $T^{-1}$ is given by the integer matrix
+-	$\bigl(\begin{smallmatrix}\delta&-\beta\\-\gamma&\alpha\end{smallmatrix}\bigr)$, whose
+-	determinant is
+-	$\delta\alpha-(-\beta)(-\gamma)=\alpha\delta-\beta\gamma=1$; running
++	primitivity. Conversely, the inverse matrix has determinant
++	$\delta\alpha-(-\beta)(-\gamma)=\alpha\delta-\beta\gamma=1$, so
+ 	the same computation with
+ 	$(\alpha,\beta,\gamma,\delta)$ replaced by
+ 	$(\delta,-\beta,-\gamma,\alpha)$ shows that $T^{-1}$ also carries
+ 	primitive pairs to primitive pairs. Hence $T$ maps the set of
+-	primitive pairs bijectively onto itself, so primitivity is preserved
+-	in both directions. Since
++	primitive pairs bijectively onto itself. Since
+ 	$g(x,y)=f(T(x,y))$ and $T$ is a primitivity-preserving bijection, $f$
+ 	and $g$ represent the same integers with matching multiplicities.
+ 	(b) For $f=(a,b,c)$, write $f(x,y)=(x,y)F(x,y)^{\mathsf{T}}$ with the symmetric matrix $F=
+@@ -10305,8 +10309,8 @@
+ 		preserved. In particular, their least positive values agree and $a'=a$. Now $f$ takes the value
+ 		$g(1,0)=a'=a$ at the first column of $T$, so this column is a minimal vector of $f$.
+ 		If the equivalence sends $(1,0)$ to $\pm(1,0)$, then composition with $\pm I$ makes the first
+-	column of its matrix $(1,0)^{\mathsf{T}}$. The matrix is
+-	$\bigl(\begin{smallmatrix}1&n\\0&1\end{smallmatrix}\bigr)$. Thus $b'=b+2an$. Since $|b|,|b'|\le a$, the only
++	column of its matrix $(1,0)^{\mathsf{T}}$. Since the determinant is $1$, the matrix is then
++	$\bigl(\begin{smallmatrix}1&n\\0&1\end{smallmatrix}\bigr)$ for some $n\in\mathbb{Z}$. Thus $b'=b+2an$. Since $|b|,|b'|\le a$, the only
+ 	possibilities are $n=0$, or the boundary interchange $b=-a$ with $b'=a$ ($n=1$), or $b=a$ with
+ 	$b'=-a$ ($n=-1$). The boundary rule, which requires $b\ge0$ when $|b|=a$ and $b'\ge0$ when $|b'|=a$, excludes the negative endpoint in each of these two cases, so $b'=b$ and then
+ 	$c'=c$ from $b^2-4ac=D$.
+@@ -10365,7 +10369,7 @@
+ 		-2 \pmod{p}$ and $\legs{-2}{p} = 1$. ($\Leftarrow$)
+ 	Choose $u$ with $u^2 \equiv -2 \pmod{p}$. Since $p$ is odd, this
+ 	congruence gives $p\nmid u$, so Thue's lemma
+-	(Theorem~\ref{thm:8.1.1}) supplies nonzero $x,y$ satisfying $0<|x|<\sqrt{p}$, $0<|y|<\sqrt{p}$, and $x \equiv u y \pmod{p}$; then $x^2 \equiv -2y^2 \pmod{p}$, so $p \mid
++	(Theorem~\ref{thm:8.1.1}) supplies $x,y$ satisfying $0<|x|<\sqrt{p}$, $0<|y|<\sqrt{p}$, and $x \equiv u y \pmod{p}$; then $x^2 \equiv -2y^2 \pmod{p}$, so $p \mid
+ 		x^2 + 2y^2$ and $0 < x^2 + 2y^2 < 3p$, giving $x^2 + 2y^2 \in \{p,
+ 		2p\}$. If it equals $2p$, then $x$ is even, say $x = 2x'$, and $p = y^2 +
+ 		2x'^2$. In either case $p$ has the form $X^2 + 2Y^2$. Finally,
+@@ -10538,8 +10542,8 @@
+ 	boundary rule $b \ge 0$ (as $|b| = a$) selects $(2, 2, 3) = 2x^{2} +
+ 		2xy + 3y^{2}$. Both are primitive. By Theorem~\ref{thm:8.6.3}, they represent the two
+ 	proper-equivalence classes of primitive positive-definite forms of
+-	discriminant $-20$, so $h(-20)=2$. Proper equivalence preserves the
+-	represented integers by Theorem~\ref{thm:8.6.1}(a).
++	discriminant $-20$, so $h(-20)=2$. Since proper equivalence preserves the
++	represented integers (Theorem~\ref{thm:8.6.1}(a)), part (a) follows.
+ 	To distinguish the two forms, note that $5 \equiv 1 \pmod{4}$ gives $x^{2} + 5y^{2}
+ 		\equiv x^{2} + y^{2} \pmod{4}$, so an odd value of $x^{2} + 5y^{2}$ is
+ 	congruent to $1$ modulo $4$. Since part (a) limits $p$ to
+@@ -11775,10 +11779,7 @@
+ 	factorizations $n=ab$ with $1\le a\le b$. If $n$ is prime, its only
+ 	such factorization is $a=1,b=n$, giving the unique good
+ 	$t=\frac{n+1}{2}$; hence $t^*=\frac{n+1}{2}$. If $n$ is composite,
+-	write $n=ab$ with $1<a\le\sqrt{n}\le b<n$. The function $f(x)=x+\frac{n}{x}$ satisfies
+-	$f(x)-f(y)=(x-y)\big(1-\frac{n}{xy}\big)$, which has
+-	the sign of $-(x-y)$ whenever $0<xy<n$; taking $x=a\le\sqrt{n}$ and
+-	$y=1$ gives $0<xy=a\le\sqrt{n}<n$ (as $n>1$), so $f(a)<f(1)=1+n$, that is, $a+b<n+1$. Hence the good
++	write $n=ab$ with $1<a\le\sqrt{n}\le b<n$. Since $a,b>1$, we have $(a-1)(b-1)>0$, that is, $a+b<ab+1=n+1$. Hence the good
+ 	value $t=\frac{a+b}{2}$ corresponding to $(a,b)$
+ 	satisfies $t<\frac{n+1}{2}$. Therefore $t^*\le t<\frac{n+1}{2}$, so
+ 	$t^*\neq\frac{n+1}{2}$. By the bijection, $t^*$ corresponds to a
+@@ -11793,8 +11794,8 @@
+ \begin{theorem}\label{thm:9.5.2} In the setting of
+ 	Definition~\ref{def:9.5.1}, let $p$ be a prime factor of $n$ and write
+ 	$p-1=\prod_{i=1}^{r}\ell_i^{e_i}$, where $r\ge0$, the $\ell_i$ are distinct primes,
+-	and $e_i\in\mathbb{Z}^+$. For $p=2$, the product is empty.
+-	Suppose $\ell_i^{e_i}\le B$ for $1\le i\le r$, so that $(p-1)\mid M$.
++	and $e_i\in\mathbb{Z}^+$. Suppose $\ell_i^{e_i}\le B$ for $1\le i\le r$, so that $(p-1)\mid M$
++	(for $p=2$, the product is empty and $p-1=1$ divides $M$).
+ 	Then $d=\gcd(a^M-1,n)$ is divisible by $p$. If $n\nmid a^M-1$, then $d$ is a
+ 	nontrivial divisor of $n$ ($1<d<n$).
+ \end{theorem}
+@@ -12117,9 +12118,9 @@
+ 	$h\in\mathbb{Z}[t]$. Thus $g(t)\coloneqq1+Qt\,h(t)\equiv1\pmod{Q}$, so
+ 	$\gcd(g(t), Q)=1$; and since $f$ is nonconstant, $g$ is nonconstant,
+ 	so $|g(t)|>1$ for all large $|t|$. Choose such an integer $t$ with the same sign as $c$, so that the
+-	argument $cQt$ is a positive integer. Any prime $q\mid g(t)$ then divides
+-	$f(cQt)$ yet is coprime to $Q$, so $q\notin\{q_1,\ldots,q_r\}$, a
+-	contradiction, since $f(cQt)=c\,g(t)\neq0$. This proves that infinitely many primes divide nonzero values of $f$ at positive integers.
++	argument $cQt$ is a positive integer. Then $f(cQt)=c\,g(t)$ is a nonzero value of $f$, and any
++	prime $q\mid g(t)$ divides it yet is coprime to $Q$, so $q\notin\{q_1,\ldots,q_r\}$, a
++	contradiction. This proves that infinitely many primes divide nonzero values of $f$ at positive integers.
+ \end{proof}
+ \begin{theorem}[Mertens's first theorem]\label{thm:9.6.9} As $x\to\infty$,
+ 	we have $\sum_{p \le x} \tfrac{\ln p}{p} = \ln x + O(1)$.
+@@ -12291,10 +12292,9 @@
+ 			$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{q^2}\le\tfrac{1}{q'^2}$.
+ 			Thus $S\neq\varnothing$. Since $\alpha$ is irrational, $\big|\alpha-\tfrac{p}{q}\big|>0$ for
+ 			each such rational, so $\delta\coloneqq\min_{p/q\in S}\big|\alpha-\tfrac{p}{q}\big|>0$.
+-			Choose $N$ with $\tfrac{1}{N}<\delta$; the construction above produces $p/q$ with $q\le N$ and
+-			$\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{qN}\le\tfrac{1}{q^2}$; writing this fraction in lowest
+-			terms as $p'/q'$, we get $q'\le q$ and
+-	$\big|\alpha-\tfrac{p'}{q'}\big|=\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{q^{2}}\le\tfrac{1}{q'^{2}}$. Thus $p'/q'\in S$, yet
++			Choose $N$ with $\tfrac{1}{N}<\delta$. The construction above produces $p/q$ with $q\le N$ and
++			$\big|\alpha-\tfrac{p}{q}\big|<\tfrac{1}{qN}\le\tfrac{1}{N}$, and its reduction $p'/q'$ to lowest
++			terms lies in $S$, as just shown, yet
+ 	$\big|\alpha-\tfrac{p'}{q'}\big|<\tfrac{1}{N}<\delta$, contradicting
+ 	the minimality of $\delta$. Therefore $S$ is infinite. For each fixed
+ 	$q$, only finitely many integers $p$ can satisfy
+@@ -13511,9 +13511,9 @@
+ 	coefficient is divisible by $p$, so $\deg\bar g=\deg g\ge1$ and
+ 	$\deg\bar h=\deg h\ge1$. Moreover, $\bar f = \bar a_n x^n = \bar g\bar h$
+ 	in $\mathbb{F}_p[x]$.
+-		Since $\mathbb{F}_p$ is a field, a product of nonzero polynomials over $\mathbb{F}_p$ is nonzero,
+-		so the lowest-degree nonzero term of a product is the product of the lowest-degree nonzero terms
+-		of the factors.
++		Since $\mathbb{F}_p$ is a field, a product of two nonzero elements of $\mathbb{F}_p$ is nonzero,
++		so the lowest-degree nonzero term of a product of nonzero polynomials over $\mathbb{F}_p$ is the
++		product of the lowest-degree nonzero terms of the factors.
+ 		As the product $\bar g\bar h=\bar a_n x^n$ has its only nonzero term in degree $n=\deg\bar g+\deg\bar h$, the
+ 		lowest terms of $\bar g$ and $\bar h$ must lie in degrees $\deg\bar g$ and $\deg\bar h$,
+ 		respectively;
+@@ -14049,6 +14049,9 @@
+ \end{proof}
+ \subsection{The Partition Function}
+ 
++In this subsection, $\lambda$ denotes a partition, unrelated to the Carmichael function
++$\lambda(m)$ of Definition~\ref{def:6.4.1}.
++
+ \begin{definition}[partition function]\label{def:12.5.1} For an integer
+ 	$n\ge1$, let $p(n)$ be the number of partitions of $n$, that is, the number of ways to write $n$ as an unordered
+ 	sum of positive integers, called the parts. The empty partition is the unique partition
+@@ -14222,8 +14225,6 @@
+ 	$1\le j\le\lambda_1$; thus trailing zeros are omitted. Its Ferrers
+ 	diagram is the transpose of the diagram of $\lambda$. The empty
+ 	partition has an empty Ferrers diagram and is its own conjugate.
+-	In this subsection, $\lambda$ denotes a partition, unrelated to the Carmichael function
+-	$\lambda(m)$ of Definition~\ref{def:6.4.1}.
+ \end{definition}
+ \begin{theorem}\label{thm:12.5.5} For every $n\ge1$ and every partition
+ 	$\lambda$ of $n$, the conjugate $\lambda'$ (Definition~\ref{def:12.5.2}) is again a partition of $n$; one has
